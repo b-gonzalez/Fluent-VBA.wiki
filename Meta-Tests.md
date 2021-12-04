@@ -1,4 +1,4 @@
-These are the MetaTests located in the mTests module. They are listed here for convenience:
+These are the MetaTests located in the mTests module. These tests are used by the framework to test itself. This is mostly done using the EqualTo() method. They are listed here for convenience:
 
     Private Sub MetaTests()
         Dim Fluent As IFluent

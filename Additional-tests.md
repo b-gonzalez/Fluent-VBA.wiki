@@ -22,11 +22,9 @@ These are various additional tests that document the flexibility with which test
         Result.ShouldNot.Have.LengthOf (0) 'true
         Result.ShouldNot.Have.MaxLengthOf (0) 'true
         Result.ShouldNot.Have.MinLengthOf (3) 'true
-    '
         Result.Should.Have.LengthOf (0) 'false
         Result.Should.Have.MaxLengthOf (1) 'false
         Result.Should.Have.MinLengthOf (3) 'false
-        
     End Sub
     
     Private Sub Example2()
@@ -212,7 +210,6 @@ These are various additional tests that document the flexibility with which test
         
         Result.Meta.TestName = "Test - result should have min length of 3 - "
         Debug.Assert Result.Should.Have.MinLengthOf(3)  'false
-        
     End Sub
     
     Private Sub Example5()

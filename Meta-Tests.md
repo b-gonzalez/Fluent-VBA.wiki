@@ -5,7 +5,6 @@ The testFluent is assigned a boolean value to its TestValue property. This value
     Private Sub MetaTests()
         Dim Fluent As IFluent
         Dim testFluent As IFluent
-        Dim testResult As Boolean
         
         Set testFluent = New cFluent
         Set Fluent = New cFluent

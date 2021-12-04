@@ -31,7 +31,7 @@ The testFluent is assigned a boolean value to its TestValue property. This value
         Debug.Assert Fluent.ShouldNot.Be.EqualTo(False)
     End Sub
 
-I've also rewritten these tests to use the new IFluentOf interface:
+I've also rewritten these tests to use the new IFluentOf interface. This was mostly done to provide additional testing documentation to tests using the IFluentOf interface:
 
     Private Sub MetaTests2()
         Dim Fluent As IFluent

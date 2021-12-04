@@ -1,4 +1,6 @@
-These tests are used by the framework to test itself. The testFluent is assigned a boolean value to its TestValue property. This value is then checked using Should.Be.EqualTo() which returns a boolean. The returned boolean for the testFluent is then assigned to the non-test Fluent's TestValue property. Finally this testValue is checked using the ShouldNot.Be.EqualTo():
+These tests are used by the framework to test itself. 
+
+The testFluent is assigned a boolean value to its TestValue property. This value is then checked using Should.Be.EqualTo() which returns a boolean. The returned boolean for the testFluent is then assigned to the non-test Fluent's TestValue property. Finally this testValue is checked using the ShouldNot.Be.EqualTo():
 
     Private Sub MetaTests()
         Dim Fluent As IFluent

@@ -1,6 +1,6 @@
 A list of the various tests that document usage of the API. This is broken down into two set of tests. The first set of tests document the API. The second set of tests, while also documenting the API, also tests the opposite of the first set of tests. These are located in the mTests module and are listed here for convenience:
 
-    '---------First set of tests start------------
+First set of tests
 
     Private Sub documentationTests()
         Dim Fluent As IFluent
@@ -129,10 +129,8 @@ A list of the various tests that document usage of the API. This is broken down 
         Fluent.TestValue = testFluent.Should.Be.LessThanOrEqualTo(11)
         Debug.Assert Fluent.Should.Be.EqualTo(True)
         Debug.Assert Fluent.ShouldNot.Be.EqualTo(False)
-
-        '---------First set of tests end------------
         
-        '---------Second set of tests start------------
+Second set of tests
         
         testFluent.TestValue = 10
         Fluent.TestValue = testFluent.ShouldNot.Be.EqualTo(10) ''
@@ -253,6 +251,4 @@ A list of the various tests that document usage of the API. This is broken down 
         Fluent.TestValue = testFluent.ShouldNot.Be.LessThanOrEqualTo(11)
         Debug.Assert Fluent.Should.Be.EqualTo(False)
         Debug.Assert Fluent.ShouldNot.Be.EqualTo(True)
-
-        '---------Second set of tests end------------
     End Sub

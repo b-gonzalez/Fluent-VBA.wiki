@@ -5,7 +5,7 @@ These are various additional tests that document the flexibility with which test
         Set Result = New cFluent
         Result.TestValue = 10
            
-        Result.Meta.PrintResults = True
+        Result.Meta.PrintResults = True '//This prints the results of the tests to the immediate window
         
         Result.Should.Be.EqualTo (10) 'true
         Result.Should.Be.GreaterThan (9) 'true
@@ -63,7 +63,7 @@ These are various additional tests that document the flexibility with which test
         
         For i = LBound(Result) To UBound(Result)
             Set Result(i) = New cFluent
-            Result(i).Meta.TestName = TestNames(i)
+            Result(i).Meta.TestName = TestNames(i) '// The TestName property sets the name for a given test
             Result(i).Meta.PrintResults = True
             Result(i).TestValue = 10
         Next i

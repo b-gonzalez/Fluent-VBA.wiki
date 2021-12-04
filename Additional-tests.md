@@ -1,7 +1,7 @@
 These are various additional tests that document the flexibility with which tests can be created. They are located in the mTests module and are listed here for convenience:
 
     Private Sub Example1()
-        Dim Result As cFluent
+        Dim Result As IFluent
         Set Result = New cFluent
         Result.TestValue = 10
            
@@ -22,14 +22,16 @@ These are various additional tests that document the flexibility with which test
         Result.ShouldNot.Have.LengthOf (0) 'true
         Result.ShouldNot.Have.MaxLengthOf (0) 'true
         Result.ShouldNot.Have.MinLengthOf (3) 'true
+    '
         Result.Should.Have.LengthOf (0) 'false
         Result.Should.Have.MaxLengthOf (1) 'false
         Result.Should.Have.MinLengthOf (3) 'false
+        
     End Sub
     
     Private Sub Example2()
         Dim testNums As Long
-        Dim Result() As cFluent
+        Dim Result() As IFluent
         Dim TestNames() As String
         Dim i As Long
         Dim testResults() As Boolean
@@ -87,7 +89,7 @@ These are various additional tests that document the flexibility with which test
     
     Private Sub Example3()
         Dim testNums As Long
-        Dim Result() As cFluent
+        Dim Result() As IFluent
         Dim TestNames() As String
         Dim i As Long
         Dim testResults() As Boolean
@@ -151,7 +153,7 @@ These are various additional tests that document the flexibility with which test
     
     Private Sub Example4()
         Dim testNums As Long
-        Dim Result As cFluent
+        Dim Result As IFluent
         Dim TestNames() As String
         Dim i As Long
         'Dim testResults(4) As Boolean
@@ -210,13 +212,15 @@ These are various additional tests that document the flexibility with which test
         
         Result.Meta.TestName = "Test - result should have min length of 3 - "
         Debug.Assert Result.Should.Have.MinLengthOf(3)  'false
+        
     End Sub
     
     Private Sub Example5()
         Dim testNums As Long
-        Dim Result As cFluent
+        Dim Result As IFluent
         Dim TestNames() As String
         Dim i As Long
+        'Dim testResults(4) As Boolean
         Dim temp As Boolean
         
         Set Result = New cFluent

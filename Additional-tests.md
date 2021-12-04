@@ -1,5 +1,7 @@
 These are various additional tests that document the flexibility with which tests can be created. They are located in the mTests module and are listed here for convenience:
 
+Example 1
+
     Private Sub Example1()
         Dim Result As IFluent
         Set Result = New cFluent
@@ -28,7 +30,9 @@ These are various additional tests that document the flexibility with which test
         Result.Should.Have.MinLengthOf (3) 'false
         
     End Sub
-    
+
+Example 2
+
     Private Sub Example2()
         Dim testNums As Long
         Dim Result() As IFluent
@@ -87,6 +91,8 @@ These are various additional tests that document the flexibility with which test
         Debug.Assert Result(16).Should.Have.MinLengthOf(3) 'false
     End Sub
     
+Example 3
+
     Private Sub Example3()
         Dim testNums As Long
         Dim Result() As IFluent
@@ -150,6 +156,8 @@ These are various additional tests that document the flexibility with which test
             Debug.Print temp
         Next i
     End Sub
+
+Example 4
     
     Private Sub Example4()
         Dim testNums As Long
@@ -214,6 +222,8 @@ These are various additional tests that document the flexibility with which test
         Debug.Assert Result.Should.Have.MinLengthOf(3)  'false
         
     End Sub
+
+Example 5
     
     Private Sub Example5()
         Dim testNums As Long

@@ -1,4 +1,4 @@
-These are the MetaTests located in the mTests module. These tests are used by the framework to test itself. This is mostly done using the EqualTo() method. The EqualTo() method returns a boolean. So the tests check that the return value is as expected with certain arguments. They are listed here for convenience:
+These are the MetaTests located in the mTests module. These tests are used by the framework to test itself. The testFluent is assigned a boolean value to its TestValue property. This value is then checked using Should.Be.EqualTo() which returns a boolean. The returned boolean for the testFluent is then assigned to the non-test Fluent's TestValue property. Finally this testValue is checked using the ShouldNot.Be.EqualTo(). The tests are listed here for convenience:
 
     Private Sub MetaTests()
         Dim Fluent As IFluent
@@ -28,4 +28,3 @@ These are the MetaTests located in the mTests module. These tests are used by th
         Debug.Assert Fluent.Should.Be.EqualTo(True)
         Debug.Assert Fluent.ShouldNot.Be.EqualTo(False)
     End Sub
-    

@@ -1,6 +1,6 @@
 Using the IFluent interface has several advantages: 
 
-1. It removes the need for you to assign the test value using the TestValue property.
+1. It removes the need for you to assign the test value using the TestValue property. This arguably adds to the "fluency" of the tests.
 2. Writing the test value in the same line as the test can make debugging easier
 3. Writing the test value in the test this way can also can read more naturally for certain types of tests.
 

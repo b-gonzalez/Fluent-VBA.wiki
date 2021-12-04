@@ -130,26 +130,6 @@ A list of the various tests that document usage of the API. These are located in
         
         '---------negative test go here------------
         
-        testFluent.TestValue = True
-        Fluent.TestValue = testFluent.ShouldNot.Be.EqualTo(False) ''
-        Debug.Assert Fluent.Should.Be.EqualTo(True)
-        Debug.Assert Fluent.ShouldNot.Be.EqualTo(False)
-        
-        testFluent.TestValue = True
-        Fluent.TestValue = testFluent.ShouldNot.Be.EqualTo(True) ''
-        Debug.Assert Fluent.Should.Be.EqualTo(False)
-        Debug.Assert Fluent.ShouldNot.Be.EqualTo(True)
-    
-        testFluent.TestValue = False
-        Fluent.TestValue = testFluent.ShouldNot.Be.EqualTo(False) ''
-        Debug.Assert Fluent.Should.Be.EqualTo(False)
-        Debug.Assert Fluent.ShouldNot.Be.EqualTo(True)
-        
-        testFluent.TestValue = False
-        Fluent.TestValue = testFluent.ShouldNot.Be.EqualTo(True) ''
-        Debug.Assert Fluent.Should.Be.EqualTo(True)
-        Debug.Assert Fluent.ShouldNot.Be.EqualTo(False)
-        
         testFluent.TestValue = 10
         Fluent.TestValue = testFluent.ShouldNot.Be.EqualTo(10) ''
         Debug.Assert Fluent.Should.Be.EqualTo(False)

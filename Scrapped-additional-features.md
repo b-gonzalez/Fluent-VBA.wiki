@@ -71,7 +71,7 @@ still in early development. So if breaking changes are to be introduced
 it should be done now.
 
 **Con4**: While that may be true, adding the AndAlso functionality is somewhat
-moot due to being able to chain expressions with the With keyword
+moot due to being able to write multiple tests using the With keyword
 
 e.g.
 

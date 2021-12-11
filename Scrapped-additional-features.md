@@ -24,8 +24,8 @@ that could check for whether an objects value is Not Nothing.
 **Con1**: Implementing this change could (and likely would) require large internal
 api changes to alternate between value and object types. This would be due
 to current restrictions on how these types can be used together in VBA. It
-would require implemented property set procedures where applicable and the
-inclusiong of private methods to support this.
+would require implementing property set procedures where applicable and the
+inclusion of private methods to support this.
 
 **Current status**: idea scrapped (for now.)
 

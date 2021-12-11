@@ -1,4 +1,4 @@
-There were several additional features I considered adding that did not get implemented. For a few of these I left open the possibility of implementing these features at some point in the future. I think such considerations are quite interesting. And they're not something you may typically see in the software development process. So I decided I'd put the scrapped or potential features here. And I'd also put the reasoning behind such decisions.
+There were several additional features I considered adding that did not get implemented. For a few of these features I left open the possibility of implementing these features at some point in the future. I think such considerations are quite interesting. And they're not something you may typically see in the software development process. So I decided I'd put the scrapped or potential features here. And I'd also put the reasoning behind such decisions.
 
 The structure of these Ideas is as follow:
 

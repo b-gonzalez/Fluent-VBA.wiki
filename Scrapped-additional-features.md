@@ -2,7 +2,7 @@ There were several additional features I considered adding that did not get impl
 
 The structure of these Ideas is as follow:
 
-**Idea (required)**: The Idea to be implemented
+**Idea (required)**: The Idea under consideration to be implemented in the API
 
 **Details (optional)**: One or more optional details providing additional information
 

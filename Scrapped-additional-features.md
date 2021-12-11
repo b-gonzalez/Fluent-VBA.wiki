@@ -135,7 +135,7 @@ using one test and a loop or use an array of tests and get the same result.
 
 **Current conclusion**: Not worth the time or effort under current considerations.
     
-**Idea**: Consider adding a Precision property to the Meta class
+# Idea: Consider adding a Precision property to the Meta class
 
 **Detail1**: the precession property will accept a precision level for numeric comparisons
 when utilized, it will round certain decimal numbers to that precision.

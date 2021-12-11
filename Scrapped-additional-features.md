@@ -60,7 +60,7 @@ final boolean value could be calculated when a new method called FullStop
 is calculated which only returns a boolean. This would solve the problem
 while (arguably) maintaining the fluency of the underlying framework.
 
-    e.g.result.Should.Be.EqualTo(10).AndAlso.Be.GreaterThan(0).FullStop
+    e.g. Result.Should.Be.EqualTo(10).AndAlso.Be.GreaterThan(0).FullStop
 
 **Con3**: While this may work and solve the underlying problems, it also
 introduces lots of additional development work, complexity, and
@@ -75,14 +75,14 @@ moot due to being able to chain expressions with the With keyword
 
 e.g.
 
-     With result
+     With Result
        Debug.Assert .Should.Be.EqualTo (10)
        Debug.Assert .Should.Be.GreaterThan (0)
      End With
 
  or
 
-     With result
+     With Result
         Debug.Assert .Should.Be.EqualTo(10) And .Should.Be.GreaterThan(11)
      End With
 

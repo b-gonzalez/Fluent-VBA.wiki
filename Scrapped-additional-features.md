@@ -14,7 +14,7 @@ The structure of these Ideas is as follow:
 
 You can see the ideas I've considered (but not implemented) below:
 
-# Idea: Update the API to check for an object, testValue, or Nothing for pExpression 's test value to a function
+# Idea: Update the API to check for an object, testValue, or Nothing for pExpression's test value to a function
 
 **Details1**: This could be allow the usage of new methods like Something
 that could check for whether an objects value is Not Nothing.

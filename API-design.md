@@ -1,0 +1,11 @@
+There's a few things related to API design I'd like to discuss. So I thought I'd create a page to put them here:
+
+# Integrating the IFluent and IFluentOf interfaces in the cFluent class
+
+There's potentially some discussion on whether it's a good idea or not to implement both the IFluent and IFluentOf interfaces in the way that I did in both of the classes. The main advantage of doing this is that I significantly expanded functionality with very little change required from the end user. All they need to do is declare the same object under a new interface. There are potentially downsides to this approach however. While externally, the changes were simple and small, internally the changes were larger and more complex. I had to implement multiple new interfaces, new private methods, refactor other methods, and so on to integrate this new functionality. These additional changes and complexity make this project more difficult to refactor in the future. It also makes the main fluent class module inconsistent in a way with most of the other class modules. Overall, I feel that the external simplicity and productivity benefits outweigh the cons brought by the larger and more complex internal changes. I may be wrong about that of course. But that's how I felt when I designed and implemented these changes. And that's how I feel know as well.
+
+# Implementing the ShouldNot class
+
+The ShouldNot class is a bit inconsistent with the other classes. It is the only class module with "Not" in its name. I do implement negative "Not" classes for some of the other classes (e.g. have, be, etc.) But they don't have "Not" in their name like shouldNot does.
+
+Ideally, it would have been great to have the design work like Should.Not.Be instead of Shouldnot.Be. However, as you probably know, Not is a reserved keyword in VBA. So it can't be used this way. Other options than putting it on ShouldNot include putting "Not" in some of the other child classes. E.g. instead of ShouldNot.Be and ShouldNot.Have, I could have Should.NotBe and Should.NotHave. I think putting "Not" in only one place instead of multiple places simplifies the API. And that simplicity makes the API easier to use. So that's why I implemented the API that way.

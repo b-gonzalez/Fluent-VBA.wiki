@@ -1,5 +1,11 @@
 There's a few things related to API design I'd like to discuss. So I thought I'd create a page to put them here:
 
+# Using debug.assert within the API so it is not explicitly required by the user
+
+In order for the tests to stop on the line they fail on, they must be used with VBA's Debug.Assert line. It's possible to put this line in each of the testing methods. This would remove the need for the user to write this line themselves. However, I avoided this because this would take the user into the class module where the test is false. I wanted to avoid hiding the internals of the API for simplicity. So that's why I didn't implement the API this way.
+
+There are ways to get around writing Debug.Assert multiple times. One option is to put the tests an array. After that you could just iterate through that array in a loop (I documented this in some of the examples.) Perhaps as a future update I'll write some metaprogramming functionality that will add these Debug.Assert lines to the tests in the VBE.
+
 # Auto-instancing objects in the API
 
 When I was initially working on this project, I submitted a post detailing how it worked on StackExchange's code review. I received a good amount of feedback. Some of it I implemented and some I did not. I re-read the post recently to and re-read some of the suggestions. One of the things previously suggested to me was setting the predeclare ID value of the CLS files to true. This makes the classes static and provide a default instance by default. I decided against doing that because it strikes me as being "hacky". It requires you go export the CLS files, manually modify an attribute in the text editor, and then reimport the CLS files. I did not want to make a type of change which is hidden and not able to be modified within the visual basic editor. 

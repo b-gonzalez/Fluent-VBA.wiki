@@ -14,7 +14,7 @@ While I didn't implement it, the suggestion was well intentioned. In the classes
 
 Auto-instanced variables are created on an as-needed basis. The constructor for those objects runs when the first line of code using the underlying object is encountered. They are useful in scenarios where objects may or may not be conditionally created. And those are the exact type of scenario I have in this project. I have various objects (Should, Have, Not) and their negations. If I test if something Should.Be, there are various other objects I'm not creating. Some of these objects are ShouldNot, Have, NotHave, and NotBe. So in a project like this one auto-instancing could be a good alternative. The downside with auto-instanced variables is that it's impossible to check if the object is nothing. But I don't think that would be an issue for any of the classes in the project.
 
-I'm not sure if the refactor would really be "worth. It may save five to ten lines of code or less per class within the project. Perhaps if I'm bored one day I'll refactor the project and see how the changes look.
+I'm not sure if the refactor would really be "worth it". It may save five to ten lines of code or less per class within the project. Perhaps if I'm bored one day I'll refactor the project and see how the changes look.
 
 # Integrating the IFluent and IFluentOf interfaces in the cFluent class
 

@@ -58,4 +58,6 @@ Value.Meta.Printing.PrintToImmediate
 
 ## PrintToSheet
 
-The PrintToSheet method works in the same way to the PrintToImmediate method. As the name implies, the results are printed onto an Excel worksheet. The Excel worksheet comes with conditional formatting. Tests that are successful and pass will have green conditional formatting and checkmarks. Tests that fail will have red conditional formatting and have Red Xs.
+The PrintToSheet method works in the same way to the PrintToImmediate method. As the name implies, the results are printed onto an Excel worksheet. The Excel worksheet comes with conditional formatting. Tests that are successful and pass will have green conditional formatting and checkmarks. Tests that fail will have red conditional formatting and have Red Xs. Please see the example below:
+
+![PrintToSheetExample](https://user-images.githubusercontent.com/75147430/166119329-d45bac07-a053-45df-8bad-6e85a762a16a.PNG)

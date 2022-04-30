@@ -30,4 +30,4 @@ The difference is mostly related to flexibility and style of how the tests can b
 
 # The Meta property
 
-Both cFluent and cFluentOf objects incorporate cMeta objects. The cMeta objects stores test related properties and methods. You can find a breakdown of the various settings in the cMeta object here.
+Both cFluent and cFluentOf objects incorporate cMeta objects. The cMeta objects stores test related properties and methods. You can find a breakdown of the various settings in the cMeta object [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-Meta-object).

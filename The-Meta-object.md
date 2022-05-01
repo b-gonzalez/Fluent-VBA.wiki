@@ -14,4 +14,4 @@ The printing property returns cPrinting objects. These objects are responsible f
 
 ## TestCount
 
-Returns the number of tests that have been executed. This value is dependent on the TestValue property in cFluent and the Of() property in cFluentOf objects. A gap in the current implementation is to being able to get the number of tests executed for a single test value. You would currently have to update the TestValue property for every additional test you run to get the correct test count. Future implementations will likely update the API so it does not depend on the TestValue being set either by the cFluent or cFluentOf objects.
+Returns the number of tests that have been executed. This value is incremented every time one of the boolean testing methods within in the API is called.

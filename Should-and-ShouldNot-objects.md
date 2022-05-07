@@ -2,11 +2,11 @@ The cShould and cShoultNot objects both implement the IShould interface. The int
 
 ## Be
 
-The Be property returns an instance of either a cBe or a cNotBe object. This is dependent on whether the Should or ShouldNot object is called.
+The Be property returns an instance of either a cBe or a cNotBe object. This is dependent on whether the Should or ShouldNot object is called. You can see more details on the set of Be objects [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/Be-and-NotBe-objects)
 
 ## Have
 
-The Have property returns an instance of either a cHave or a cNotHave object. This is dependent on whether the Should or ShouldNot object is called.
+The Have property returns an instance of either a cHave or a cNotHave object. This is dependent on whether the Should or ShouldNot object is called. You can see more details on the set of Have objects [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/Have-and-NotHave-objects)
 
 ## Method notes
 

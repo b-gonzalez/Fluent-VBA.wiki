@@ -43,4 +43,4 @@ Checks to see if the test value is one a list of values provided to provided to 
 
 ## Something()
 
-Checks to see if an object is not nothing. Using this method or more natural than using VBA's double negative `If Not object is Nothing then`
+Checks to see if an object is not nothing. Using this method or more natural than using VBA's double negative `If Not object is Nothing then` pattern

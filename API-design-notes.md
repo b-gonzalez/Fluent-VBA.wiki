@@ -30,7 +30,7 @@ Should both of the below return true?
 
 `Fluent.Should.EvaluateTo(10)`
 
-It is true that the methods may have some overlap. However, the example above is not one of those cases. By default, EqualTo() checks for strict equality. So the test above using EqualTo() would return false since the test value of 5+5 is not identical to 10. And it is not identical to 10 in the same way that 9 is not identical to 10. Or "Hello world!" is not identical to 10. What 5+5 _evaluates to_ is identical to 10. Even with the ApproximateEqual property set to true, EqualTo() still returns false if "5+5" is provided as the test value..
+It is true that the methods may have some overlap. However, the example above is not one of those cases. By default, EqualTo() checks for strict equality. So the test above using EqualTo() would return false since the test value of 5+5 is not identical to 10. And it is not identical to 10 in the same way that 9 is not identical to 10. Or "Hello world!" is not identical to 10. What 5+5 _evaluates to_ is identical to 10. Even with the ApproximateEqual property set to true, EqualTo() still returns false if 5+5 is provided as the test value..
 
 In addition to that, EvaluateTo() also supports the ability to check for errors. You can provide a division by zero expression as a string in the test value. And you can check to see if that evaluates to xlErrDiv0. You can't do that with EqualTo.
 

@@ -22,13 +22,13 @@ I don't think it's something very important that should be prioritized. But perh
 
 On first glance one may wonder why I implemented both EvaluteTo() and EqualTo() methods in the Fluent VBA API. Aren't these methods the same? If I write
 
-Fluent.TestValue = 5 + 5
+`Fluent.TestValue = 5 + 5`
 
 Should both of the below return true?
 
-Fluent.Should.Be.EqualTo(10)
+`Fluent.Should.Be.EqualTo(10)`
 
-Fluent.Should.EvaluateTo(10)
+`Fluent.Should.EvaluateTo(10)`
 
 It is true that the methods may have some overlap. However, the example above is not one of those cases. By default, EqualTo() checks for strict equality. So the test above using EqualTo() would return false since the test value of 5+5 is not identical to 10. It is important to note that 5+5 is not equal to 10. And it is not identical to 10 in the same way that 9 is not identical to 10. Or "Hello world!" is not identical to 10. What 5+5 _evaluates to_ is identical to 10. Even with the ApproximateEqual property set to true, EqualTo() still returns false if "5+5" is provided as the test value..
 
@@ -36,7 +36,7 @@ In addition to that, EvaluateTo() also supports the ability to check for errors.
 
 EqualTo() can also do things evaluate to cannot. EvaluateTo cannot handle expressions which aren't meant to be evaluated to something else. E.g. a simple expression like:
 
-Fluent.Should.EvaluateTo("hello world!")
+`Fluent.Should.EvaluateTo("hello world!")`
 
 would return an error. But that would not be the case using the EqualTo() method. The EqualTo method can also alternate between strict and approximate equality using the ApproximatelyEqual property. EvaluateTo() does not support such functionality.
 

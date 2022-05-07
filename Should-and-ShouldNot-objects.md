@@ -22,7 +22,7 @@ This method tests to see whether a string argument provided to EndWith() is what
 
 ## EvaluateTo()
 
-This method checks to see whether an expression provided in the test value evaluates to the parameter provided to EvaluateTo().
+This method checks to see whether an expression provided in the test value evaluates to the value provide to the method.
 
 ## StartWith()
 

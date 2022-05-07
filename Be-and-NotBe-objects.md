@@ -1,0 +1,46 @@
+The cBe and cNotBe objects both implement the IBe interface. I will provide a breakdown of the methods in each interface below. If the methods pass the test, they will return true. Otherwise they will return false. The value returned may be negated if the cNotBe object was used.
+
+## Between()
+
+Checks to see if the test value is between a range of values provided to the method.
+
+## EqualTo()
+
+Checks to see if the test value is equal to the value provided in the method. Checks for strict equality by default. Truthyness can be checked for by the function by using the ApproximatelyEqual property in the cMeta object. 
+
+## GreaterThan()
+
+Checks to see if the testValue is greater than the value provided to the method.
+
+## GreaterThanOrEqualTo()
+
+Checks to see if the test value is greater than or equal to the value provided to the method.
+
+## InDataStructure()
+
+Checks to see if the test value is located in a data structure provided to this method. The current supported data structures include:
+
+1. Arrays: jagged arrays, single dimensional, two dimensional and three-dimensional. More dimensions may be supported but three dimensions were as far as I tested. 
+2. Collections
+3. Dictionaries
+4. Arraylist
+
+In data structure can also search for this value in nested data structures. It can use recursive or iterative methods to check for a value in nested data structures. It uses recursive by default but it can be changed to use an iterative function. This can be done by setting the optional method parameter in the function to the value `flItertive`
+
+**Note:** For the dictionary object, InDataStructure checks the `items` property by default. If you need to check for the keys, explicitly reference the `keys` property when the dictionary is provided to InDataStructure.
+
+## LessThan()
+
+Checks to see if the test value is less than the value provided to the method.
+
+## LessThanOrEqualTo()
+
+Checks to see if the test value is less than or equal to the value provided to the method.
+
+## OneOf()
+
+Checks to see if the test value is one a list of values provided to provided to the parameter array. It supports checking for both values and objects simultaneously.
+
+## Something()
+
+Checks to see if an object is not nothing. Using this method or more natural than using VBA's double negative `If Not object is Nothing then`

@@ -18,7 +18,7 @@ Auto-instanced variables are created on an as-needed basis. The constructor for 
 
 I don't think it's something very important that should be prioritized. But perhaps it's minor internal update I can make to the project at some point in the future.
 
-## implementing both EvaluteTo() and EqualTo() methods in the Fluent VBA API
+## Implementing both EvaluteTo() and EqualTo() methods in the Fluent VBA API
 
 On first glance one may wonder why I implemented both EvaluteTo() and EqualTo() methods in the Fluent VBA API. Aren't these methods the same? If I write
 

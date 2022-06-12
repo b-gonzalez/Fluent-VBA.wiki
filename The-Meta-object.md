@@ -15,3 +15,7 @@ The printing property returns cPrinting objects. These objects are responsible f
 ## TestCount
 
 Returns the number of tests that have been executed. This value is incremented every time one of the boolean testing methods within in the API is called.
+
+## TestResult
+
+The TestResult object allows users to create listen to events from the TestResult object. These events are TestPassed and TestFailed. You can read more about the TestResult object [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-TestResult-object)

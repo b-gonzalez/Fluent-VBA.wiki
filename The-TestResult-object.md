@@ -1,6 +1,6 @@
 The TestResult object contains one method and two user-defined events. The method is called CheckResult and the events are called TestPassed and TestFailed
 
-#CheckResult method
+# CheckResult method
 
 The method is called CheckResult. It takes two parameters: The first is a boolean parameter called result that represents whether the test succeeded or failed. 
 

@@ -1,8 +1,8 @@
-The TestResult object contains one method and two user-defined events. The method is called CheckResult and the events are called TestPassed and TestFailed
+The TestResult object contains one method and two user-defined events. The method is called CheckTest and the events are called TestPassed and TestFailed
 
-## CheckResult method
+## CheckTest method
 
-The method is called CheckResult. It takes two parameters: The first is a boolean parameter called result that represents whether the test succeeded or failed. 
+The method is called CheckTest . It takes two parameters: The first is a boolean parameter called result that represents whether the test succeeded or failed. 
 
 The second is an object called TestDict which is expected to be a dictionary object. The TestDict object contains a variety of key-value pairs containing test information.
 

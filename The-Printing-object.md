@@ -66,6 +66,8 @@ Value.Meta.Printing.PrintToImmediate
 
 ## PrintToSheet
 
-The PrintToSheet method works in the same way to the PrintToImmediate method. As the name implies, the results are printed onto an Excel worksheet. The Excel worksheet comes with conditional formatting. Tests that are successful and pass will have green conditional formatting and checkmarks. Tests that fail will have red conditional formatting and have Red Xs. Please see the example below:
+The PrintToSheet method works in a similar way to the PrintToImmediate method. As the name implies, the results are printed onto an Excel worksheet. The results are printed to an Excel table. The Excel table comes with conditional formatting. Tests that are successful and pass will have green conditional formatting and checkmarks. Tests that fail will have red conditional formatting and have Red Xs. You can also do any operations you would normally do be able to do on an Excel table (e.g. filtering.)  Please see the example below:
 
 ![PrintToSheetExample](https://user-images.githubusercontent.com/75147430/166119329-d45bac07-a053-45df-8bad-6e85a762a16a.PNG)
+
+One thing to note is that the immediate window only supports 199 lines to be printed. So if you have more than 199 tests to print, you have to use the PrintToSheet method. After 199 lines, the immediate window will begin to replace the oldest lines with the newest ones.

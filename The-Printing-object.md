@@ -42,6 +42,14 @@ Then the string returned by the FluentPath for printing will be:
 
 `Example 1 - Result should be Equal To 5. Acutual: 5`
 
+## PassedMessage
+
+A custom string that can set to update the fluent path if a test is successful. This defaults to PASSED if it is not set by the user.
+
+## FailedMessage
+
+A custom string that can set to update the fluent path if a test is unsuccessful. This defaults to FAILED if it is not set by the user.
+
 ## PrintToImmediate
 
 The PrintToImmediate prints the previously run tests in the Fluent object to the immediate Window. So if you had code like:

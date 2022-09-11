@@ -1,4 +1,4 @@
-# Using Fluent VBA in an external project
+# Using Fluent VBA in an external Excel project
 
 All of the class modules in Fluent VBA are PublicNotCreatable. So the project can be used as a reference in other projects. If you plan on doing this I'd recommend doing the following:
 

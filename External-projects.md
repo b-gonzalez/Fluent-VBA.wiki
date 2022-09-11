@@ -3,7 +3,7 @@
 All of the class modules in Fluent VBA are PublicNotCreatable. So the project can be used as a reference in other projects. If you plan on doing this I'd recommend doing the following:
 
 1. Create a testing file that will reference the Fluent VBA workbook and the file containing the code to be tested
-2. In the VBA projects references for the testing file, reference both the Fluent VBA workbook and the file containing the code to be tested.
+2. In the VBA project's references for the testing file, reference both the Fluent VBA workbook and the file containing the code to be tested.
 3. Create a testing procedure that has a variable that has the type of cFluent or cFluentOf.
 4. Instantiate this variable using the MakeFluent function or the MakeFluentOf function for cFluent or cFluentOf types respectively.
 5. Write your tests.

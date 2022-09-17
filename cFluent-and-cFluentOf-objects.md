@@ -32,7 +32,7 @@ This method is unique to cFluentOf objects. It is used to set the testing value.
 
 # The Should and ShouldNot objects.
 
-cFluent and cFluentOf objects both incorporate Should and ShouldNot objects. They are located in slightly different places for each of the objects. cFluent objects have these as properties in the main cFluent object. cFluentOf objects have them as properties that are returned by the Of() method.
+cFluent and cFluentOf objects both incorporate Should and ShouldNot objects. They are located in slightly different places for each of the objects. cFluent objects have these as properties in the main cFluent object. cFluentOf objects have them as properties that are returned by the Of() method. You can read more about the Should and ShouldNot objects [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/Should-and-ShouldNot-objects)
 
 # The TestValue property
 

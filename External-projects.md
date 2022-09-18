@@ -21,4 +21,6 @@ After some time struggling with PowerShell, including a nasty bug related to get
 1. All of the modules from the source directory imported
 2. References added for the Microsoft Excel Object Library and the Microsoft Scripting runtime library.
 
-So you should be able to reference these any of these files in an any external project you'd like. The only file I won't be providing is for Outlook. If you want to use Fluent VBA. The files are not currently pushed to the project but they will be shortly.
+So you should be able to reference these any of these files in an any external project you'd like. You can also make copies of the files or use these files directly. The only file I won't be providing is for Outlook. If you want to use Fluent VBA with Outlook, you'll have to build from the source files. 
+
+The files are not currently pushed to the repository but they will be shortly. The file build the distribution files is the Create Office Files and import VBA modules.ps1 file. This is located in the source directory. If you run this file, you should be able to build them as well. However, you may need to trust access to the VBA project object model in order for it to work correctly. This may need to be done for Excel, Word, and PowerPoint.

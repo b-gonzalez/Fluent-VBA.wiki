@@ -23,11 +23,4 @@ After some time struggling with PowerShell, including a nasty bug related to get
 
 So you should be able to reference these any of these files in an any external project you'd like. You can also make copies of the files or use these files directly. The only file I won't be providing is for Outlook. If you want to use Fluent VBA with Outlook, you'll have to build from the source files. 
 
-The files are not currently pushed to the repository but they will be shortly. The file build the distribution files is the Create Office Files and import VBA modules.ps1 file. This is located in the source directory. If you run this file, you should be able to build them as well. However, you may need to trust access to the VBA project object model in order for it to work correctly. This may need to be done for Excel, Word, and PowerPoint.
-
-### Known bugs
-
-There are currently two bugs with the PowerShell file:
-
-1. PowerPoint files are not closing properly. So they remain open after the script is run.
-2. Access imported modules are not being saved correctly. So you have to save them to the database when the file is opened. You can just hold the enter key on your keyboard to do this. Although naturally it's annoying. I've tried a few different approaches to fix this but none have worked so far.
+The files are now in the distribution folder. The file that builds the distribution files is the Create Office Files and import VBA modules.ps1 file. This is located in the Source directory. If you run this file, you should be able to build them as well. However, you may need to trust access to the VBA project object model in order for it to work correctly. This may need to be done for Excel, Word, and PowerPoint.

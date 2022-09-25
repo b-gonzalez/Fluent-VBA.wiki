@@ -1,8 +1,8 @@
 This page will discuss the various properties and methods in the cMeta object:
 
-## AproximateEqual
+## ApproximateEqual
 
-The AproximateEqual property accepts a boolean value. It sets truthy evaluation in the EqualTo() method. This can be used for comparing strings to numbers. Or it can be used for comparing long values to double values.
+The ApproximateEqualproperty accepts a boolean value. It sets truthy evaluation in the EqualTo() method. This can be used for comparing strings to numbers. Or it can be used for comparing long values to double values.
 
 ## Epsilon
 

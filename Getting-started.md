@@ -10,4 +10,4 @@ To see more about using Fluent VBA in external projects, you can see more detail
 
 # Fluent VBA tests
 
-To see more about the various types of tests that can be written using Fluent VBA, you can see more details [here](https://github.com/b-gonzalez/Fluent-VBA/blob/main/Source/mTests.bas)
+Since Fluent VBA is a unit testing framework, it can be used to test itself. Fluent VBA incorporates nearly 180 tests to do this. To see more about the various types of tests that can be written using Fluent VBA, you can see more details [here](https://github.com/b-gonzalez/Fluent-VBA/blob/main/Source/mTests.bas)

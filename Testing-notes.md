@@ -1,3 +1,7 @@
+## Introduction
+
+All of the tests are in the mTests module. Fluent VBA implements lots of different tests to test itself. It currently integrates nearly 180 unit tests. Fluent VBA has to similar but distinct testing objects: Fluent objects and FluentOf objects. Since there are two objects, both of these objects are used to test and validate each other. The Fluent VBA library also supports user-defined events. Future updates to mTests will also incorporate user-defined events into the tests to add additional cross-checking functionality.
+
 ## Meta tests
 
 The fluent unit testing framework uses itself to test itself. Currently, the testing that's done to test itself is testing the test count property. This will later be expanded to test other functionality as well. This will include testing things like the fluent path, test name, and category.

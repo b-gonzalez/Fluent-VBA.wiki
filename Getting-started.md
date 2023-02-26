@@ -1,4 +1,6 @@
-The easiest way to get started with Fluent VBA is to create a new instance of the cFluent of cFluentOf objects. After you do that, you can do things like set properties, access method, and write your tests.
+You can get started by downloading the most recent release on the main page. The release will have Fluent VBA packaged in four Office files: Excel, Word, PowerPoint, and Access. You can also create these files yourself using the functions in the functions.ps1 file in the Scripts folder. This file is used by Fluent VBA to create the Office applications in the release.
+
+Once you have the file open, the easiest way to get started with Fluent VBA is to create a new instance of the cFluent of cFluentOf objects. You can look at the tests in mTests.bas to get an idea of how to instantiate Fluent VBA objects.
 
 # cFluent and cFluentOf objects
 

@@ -1,6 +1,6 @@
 ## Introduction
 
-Fluent VBA implements lots of different tests to test itself. Most of the testing code is in the mTests module with some additional testing code being in the zUdeTests class module. It currently integrates over 170 unit tests. Fluent VBA has two similar but distinct testing objects: Fluent objects and FluentOf objects. Since there are two objects, both of these objects are used to test and validate each other. And both tests are linked to user-defined events that help test, cross-check, and validate the testing functionality of Fluent VBA.
+Fluent VBA implements lots of different tests to test itself. Most of the testing code is in the mTests module with some additional testing code being in the zUdeTests class module. It currently integrates over 180 unit tests. Fluent VBA has two similar but distinct testing objects: Fluent objects and FluentOf objects. Since there are two objects, both of these objects are used to test and validate each other. And both tests are linked to user-defined events that help test, cross-check, and validate the testing functionality of Fluent VBA.
 
 ## Equality tests
 

@@ -14,4 +14,4 @@ The mTests module has a DocumentationTests sub that contains several dozen tests
 
 I have a few different example subs that are available. These example subs give an idea as to the flexibility of how tests should be written. These tests were tests I had when I first created the library and may no longer work.
 
-The last "test" I have is the fluentExample test. This is the example that I use on the main page of the Fluent VBA repository. I also have the returnVal helper function which it uses. This function just returns the parameter provided to it as an input.
+In addition to the example tests, the last "test" I have is the fluentExample test. This is the example that I use on the main page of the Fluent VBA repository. I also have the returnVal helper function which it uses. This function just returns the parameter provided to it as an input.

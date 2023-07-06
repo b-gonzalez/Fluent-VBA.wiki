@@ -48,7 +48,7 @@ To work around these problems, I made some changes to the API. The class that wa
 
 Casting between the cFluent and cFluentOf objects is now not possible. So the data of one object can no longer be used and shared by two different interfaces. I also think that separating it out into different classes simplifies the design. While the initial implementation didn't take advantage of the simplified design, the new version now does. The current version uses cFluent and cFluentOf much like IFluent and IFluentOf were used initially. The design is now simplified but casting is not possible. There is slightly more complexity with users needing to know and instantiate two objects instead of one. But that complexity is outweighed by the benefits imo.
 
-# addFluentPathNew
+## addFluentPathNew
 
 addFluentPathNew() is a method in the cExpressions object. It is used to create and add the FluentPath for the test.
 

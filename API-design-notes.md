@@ -2,9 +2,7 @@ There's a few things related to API design I'd like to discuss. So I thought I'd
 
 ## Using Debug.Assert with the testing methods
 
-In order for the tests to stop on the line they fail on, they must be used with VBA's Debug.Assert line. All of the tests I've written are written to use Debug.Assert. And this is the only way for the tests to stop on the testing line. There may be other "hacky" ways to do this. But I'm not interested in any of those approaches.
-
-Previously, this was also the only way to stop on tests that have failed. However, that is no longer the case. You can now listen to the TestFailed event in the TestResult object to do this. You can read more about how to do that in the TestResult object [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-TestResult-object)
+Previously in order for the tests to stop on the line they fail on, they had to be used with VBA's Debug.Assert. All of the tests I've written are written to use Debug.Assert. However, that is no longer the case. You can now listen to the TestFailed event in the TestResult object to do this. After that's done, you would have to work through the call stack to find the line the test failed on. You can read more about how to do that in the TestResult object [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-TestResult-object)
 
 ## Auto-instancing objects in the API
 

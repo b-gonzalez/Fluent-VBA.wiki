@@ -2,7 +2,7 @@ You can get started by downloading the most recent release on the main page. The
 
 **Note:** If you use the distribution file, macros may be blocked from the project due to the files being untrusted. To fix this, you can right click on the file and select properties. On the general tab, there will be a security section towards the very bottom. Check the unblock box towards the right hand side in the security section.
 
-Once you have the file open, the easiest way to get started with Fluent VBA is to create a new instance of the cFluent of cFluentOf objects. You can look at the tests in mTests.bas to get an idea of how to instantiate Fluent VBA objects.
+Once you have the file open, the easiest way to get started with Fluent VBA is to create a new instance of the cFluent of cFluentOf objects like I show in the homepage. You can look at the tests in mTests.bas to get an idea of the different methods and objects in the Fluent VBA API. You can also read the documentation on GitHub
 
 # cFluent and cFluentOf objects
 

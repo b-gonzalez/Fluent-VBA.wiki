@@ -26,4 +26,6 @@ This script contains various functions for making the office files as well as do
 
 ## Usage on Mac
 
-While I don't have a script handy for it right now, I will be adding a file soon that will create an Excel office file that will be cross-platform. This script will be using the excellent [ImportExcel](https://github.com/dfinke/ImportExcel) module. Unfortunately, as of now, only Excel will be supported since it does not seem there is an equivalent ImportWord, ImportPowerPoint, etc.
+While I don't have a script handy for it right now, I will be adding a file soon that will create an Excel office file that will be cross-platform. This script will be using the excellent [ImportExcel](https://github.com/dfinke/ImportExcel) module. 
+
+Unfortunately, as of now, only Excel will be supported since it does not seem there is an equivalent ImportWord, ImportPowerPoint, etc.

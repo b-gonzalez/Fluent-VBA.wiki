@@ -8,7 +8,7 @@ This script is used to create the distribution archive file from the distributio
 
 ## Create Office Files
 
-This script is used to create the distribution files that are in the distribution directory. This is mostly done using COM objects. As a result of that, the script cannot be used on macs. 
+This script is used to create the distribution files that are in the distribution directory. This is mostly done using COM objects. As a result of that, the script cannot be used on macs. For additional options on the mac for Excel, please see the "usage on mac" section in the "other topics" section.
 
 ## Export Modules from Office Files
 

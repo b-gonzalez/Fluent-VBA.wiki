@@ -30,8 +30,10 @@ This script contains various functions for making the office files as well as do
 
 ## OpenXML with C#
 
-I have now created the Create Office Files OpenXML.ps1 file. I initially expected this to take some time. But I was able to find and adapt most of the code required to do this. So I was able to do some research and write a script that does this within a day. The script is similar to the original Create Office Files script but it works a bit differently.
+I have now created the Create Office Files OpenXML.ps1 file. I initially expected this to take some time. But I was able to find and adapt most of the code required to do this. So I was able to do some research and write a script that does this within a day or so. The script is similar to the original Create Office Files script but it works a bit differently.
 
 The original script used COM objects. While this is fine in Windows, you are unable to use COM objects on mac. So that was the motivation for developing this script. This new script uses OpenXML which should be cross platform. One advantage of the original script that uses COM objects is that it's able to import the .bas files directly. OpenXML is not capable of doing that. What it is capable of doing is copying a VBA project from one file to another. And that more or less accomplishes the same thing. An updated workflow that uses this script will likely use the excellent [ImportExcel](https://github.com/dfinke/ImportExcel) module as well. ImportExcel will be used to create an xlsm file from the source .bas and .cls files. And once the xlsm file is created, the VBA project can be copied to other document files like Word, PowerPoint, etc.
 
 The script currently only copied from two files of the same type of program (e.g. Excel to Excel, Word to Word, etc.) So future updates to this script will try to eliminate this restriction.
+
+I think using OpenXML is probably the best and most flexible solution. But depending on the issues I may run into using it, I can always look into using the interop Microsoft.Office.Interop APIs as well.

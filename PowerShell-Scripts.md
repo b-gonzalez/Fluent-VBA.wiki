@@ -8,7 +8,11 @@ This script is used to create the distribution archive file from the distributio
 
 ## Create Office Files
 
-This script is used to create the distribution files that are in the distribution directory. This is mostly done using COM objects. As a result of that, the script cannot be used on macs. For additional options on the mac for Excel, please see the "usage on mac" section in the "other topics" section.
+This script is used to create the distribution files that are in the distribution directory. This is mostly done using COM objects. As a result of that, the script cannot be used on macs. Currently, I'm working on a new script to do this that will, hopefully, be cross platform. You can see a discussion of this in "Create Office Files OpenXML" in the next section.
+
+## Create Office Files OpenXML
+
+This is a draft of a new script that can be used to make the distribution files. This script mainly uses the OpenXML .NET library using C# code that's compiled in PowerShell to accomplish this. The script is still a work in progress. But I've done testing on xlsm, docm, and pptm files and they all appear to be working as expected. For additional details, please see the "OpenXML with C#" section in the "other topics" section.
 
 ## Export Modules from Office Files
 
@@ -24,8 +28,10 @@ This script contains various functions for making the office files as well as do
 
 # Other topics
 
-## Usage on Mac
+## OpenXML with C#
 
-While I don't have a script handy for it right now, I will be adding a file soon that will create an Excel office file that will be cross-platform. This script will be using the excellent [ImportExcel](https://github.com/dfinke/ImportExcel) module. 
+I have now created the Create Office Files OpenXML.ps1 file. I initially expected this to take some time. But I was able to find and adapt most of the code required to do this. So I was able to do some research and write a script that does this within a day. The script is similar to the original Create Office Files script but it works a bit differently.
 
-Unfortunately, as of now, only Excel will be supported since it does not seem there is an equivalent ImportWord, ImportPowerPoint, etc.
+The original script used COM objects. While this is fine in Windows, you are unable to use COM objects on mac. So that was the motivation for developing this script. This new script uses OpenXML which should be cross platform. One advantage of the original script that uses COM objects is that it's able to import the .bas files directly. OpenXML is not capable of doing that. What it is capable of doing is copying a VBA project from one file to another. And that more or less accomplishes the same thing. An updated workflow that uses this script will likely use the excellent [ImportExcel](https://github.com/dfinke/ImportExcel) module as well. ImportExcel will be used to create an xlsm file from the source .bas and .cls files. And once the xlsm file is created, the VBA project can be copied to other document files like Word, PowerPoint, etc.
+
+The script currently only copied from two files of the same type of program (e.g. Excel to Excel, Word to Word, etc.) So future updates to this script will try to eliminate this restriction.

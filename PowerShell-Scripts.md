@@ -8,15 +8,15 @@ This script is used to create the distribution archive file from the distributio
 
 ## Create Office Files
 
-This script is used to create the distribution files that are in the distribution directory. This is mostly done using COM objects. As a result of that, the script cannot be used on macs. Currently, I'm working on a new script to do this that will, hopefully, be cross platform. You can see a discussion of this in "Create Office Files OpenXML" in the next section.
+This script is used to create the distribution files that are in the distribution directory. This is mostly done using COM APIs. As a result of that, the script may not be usable on macs. I am currently looking into alternatives for this using OpenXML. You can see a discussion of this in "Create Office Files OpenXML" in the next section.
 
 ## Create Office Files OpenXML
 
-This is a draft of a new script that can be used to make the distribution files. This script mainly uses the OpenXML .NET library using C# code that's compiled in PowerShell to accomplish this. The script is still a work in progress. But I've done testing on xlsm, docm, and pptm files and they all appear to be working as expected. For additional details, please see the "OpenXML with C#" section in the "other topics" section.
+This is a draft of a new script that can be used to make the distribution files. This script mainly uses the OpenXML .NET library using C# code that's compiled in PowerShell to accomplish this. The script is still a work in progress. But I've done testing on xlsm, docm, and pptm files and they all appear to be working as expected. However, additional work is needed. For additional details, please see the "OpenXML with C#" section in the "other topics" section.
 
 ## Export Modules from Office Files
 
-This script exports the modules from the source office file.This script was mainly written so that I can do the whole import and export process programmatically. Initially, the files were exported using Rubberduck VBA. So the process was a mix of code and manual exporting. It does have a few advantages over Rubberduck however: 
+This script exports the modules from the source office file. This script was mainly written so that I can do the whole import and export process programmatically. Initially, the files were exported using Rubberduck VBA. So the process was a mix of code and manual exporting. It does have a few advantages over Rubberduck however: 
 
 This script has over Rubberduck is that Rubberduck exports every object in the project. Export Modules allows you to specify which modules you want using an enum called VbaType. So you can avoid the .doccls modules that rubberduck would otherwise export.
 

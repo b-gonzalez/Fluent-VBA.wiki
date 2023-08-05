@@ -4,7 +4,7 @@ Since I have multiple PowerShell scripts that I use for Fluent VBA, I thought I'
 
 ## Create compressed files and new release
 
-This script is used to create the distribution archive file from the distribution directory and publish this file to GitHub
+This script is used to create the distribution archive file from the distribution directory and publishes this file to GitHub
 
 ## Create Office Files
 

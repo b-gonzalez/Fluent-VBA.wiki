@@ -4,7 +4,7 @@ Fluent VBA implements lots of different tests to test itself. Most of the testin
 
 ## Equality tests
 
-Most of the tests use the EqualTo() method to ensure that the correct result is returned. Because of this, I wrote a number of tests using the EqualTo() method to ensure that the tests are working correctly.
+Most of the tests use the EqualTo() method to ensure that the correct result is returned. Because of this, I wrote a number of tests using the EqualTo() method is working correctly and returning the correct value it is expected to return.
 
 ## Documentation tests
 

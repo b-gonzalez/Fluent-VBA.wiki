@@ -1,6 +1,6 @@
 ## Introduction
 
-Fluent VBA implements lots of different tests to test itself. Most of the testing code is in the mTests module with some additional testing code being in the zUdeTests class module. It currently integrates over 180 unit tests. You can see all of the tests that Fluent VBA uses to test itself [here](https://github.com/b-gonzalez/Fluent-VBA/blob/main/Source/mTests.bas) 
+Fluent VBA implements lots of different tests to test itself. Most of the testing code is in the mTests module with some additional testing code being in the zUdeTests class module. It currently integrates nearly 190 unit tests. You can see all of the tests that Fluent VBA uses to test itself [here](https://github.com/b-gonzalez/Fluent-VBA/blob/main/Source/mTests.bas) 
 
 ## Testing structure
 

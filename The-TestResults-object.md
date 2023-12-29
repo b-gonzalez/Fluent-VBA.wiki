@@ -1,4 +1,4 @@
-The TestResult object contains one method and three user-defined events. The method that it implements is called CheckTest. And the events that it implements are called TestCompleted, TestPassed, and TestFailed.
+The TestResults object contains one method and three user-defined events. The method that it implements is called CheckTest. And the events that it implements are called TestCompleted, TestPassed, and TestFailed.
 
 ## CheckTest method
 
@@ -10,4 +10,4 @@ The CheckTest method always raises the TestCompleted event. The TestPassed and T
 
 If Result is true, the TestPassed user-defined event is raised. Otherwise, the TestFailed user-defined event is raised. Both events have the TestDict passed as a parameter.
 
-The TestResult object is accessible through the Meta object's getTestResult method. Once you assign this object to a variable that's declared with WithEvents, you can listen to the events in the TestResult object. You can see an example of how the to use these user-defined events using the UserDefinedEventExample in mTests. This creates an instance of the zUDE class which implements and raises these user-defined events.
+The TestResults object is accessible through the Meta object's getTestResults method. Once you assign this object to a variable that's declared with WithEvents, you can listen to the events in the TestResults object. You can see an example of how the to use these user-defined events using the UserDefinedEventExample in mTests. This creates an instance of the zUDE class which implements and raises these user-defined events.

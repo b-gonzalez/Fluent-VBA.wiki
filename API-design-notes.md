@@ -8,25 +8,28 @@ You can listen to the TestFailed event in the TestResults object to do this. Aft
 
 TestResults is also iterable. So you can iterate through TestResults using a cTestResult object. From there, you'd Debug.Assert the Result property of the cTestResult object. All of the main tests have been updated to use this. But you can see an example below:
 
-    Option Explicit
+```vba
+Option Explicit
+
+Sub subby()
+    Dim fluent As cFluent
+    Dim tr As cTestResult
     
-    Sub subby()
-        Dim fluent As cFluent
-        Dim tr As cTestResult
-        
-        Set fluent = New cFluent
-        
-        fluent.TestValue = 10
-        
-        fluent.Should.Be.EqualTo 10
-        fluent.Should.Be.GreaterThan 9
+    Set fluent = New cFluent
     
-        For Each tr In fluent.Meta.TestResults
-            Debug.Assert tr.Result
-        Next tr
-        
-        Debug.Print "Finished!"
-    End Sub
+    fluent.TestValue = 10
+    
+    fluent.Should.Be.EqualTo 10
+    fluent.Should.Be.GreaterThan 9
+
+    For Each tr In fluent.Meta.TestResults
+        Debug.Assert tr.Result
+    Next tr
+    
+    Debug.Print "Finished!"
+End Sub
+
+```
 
 ## Auto-instancing objects in the API
 

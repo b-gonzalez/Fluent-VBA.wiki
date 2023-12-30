@@ -6,30 +6,7 @@ Previously in order for the tests to stop on the line they fail on, they had to 
 
 You can listen to the TestFailed event in the TestResults object to do this. After that's done, you would have to work through the call stack to find the line the test failed on. the zUDE class module shows examples of how to do this. You can read more about how to do that with the TestResults object [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-TestResult-object)
 
-TestResults is also iterable. So you can iterate through TestResults using a cTestResult object. From there, you'd Debug.Assert the Result property of the cTestResult object. All of the main tests have been updated to use this. But you can see an example below:
-
-```vba
-Option Explicit
-
-Sub subby()
-    Dim fluent As cFluent
-    Dim tr As cTestResult
-    
-    Set fluent = New cFluent
-    
-    fluent.TestValue = 10
-    
-    fluent.Should.Be.EqualTo 10
-    fluent.Should.Be.GreaterThan 9
-
-    For Each tr In fluent.Meta.TestResults
-        Debug.Assert tr.Result
-    Next tr
-    
-    Debug.Print "Finished!"
-End Sub
-
-```
+TestResults is also iterable. So you can iterate through TestResults using a cTestResult object. From there, you'd Debug.Assert the Result property of the cTestResult object. All of the main tests have been updated to use this. You can see an example [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-TestResults-object#newenum).
 
 ## Auto-instancing objects in the API
 

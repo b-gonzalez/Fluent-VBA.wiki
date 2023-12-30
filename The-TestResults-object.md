@@ -6,7 +6,7 @@ And the events that it implements are called TestCompleted, TestPassed, and Test
 
 ## CheckTest method
 
-The CheckTest method takes one parameter called TestResult which is a TestResult object.
+The CheckTest method takes one parameter called TestResult which is a TestResult object. You can read more about TestResult objects [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-TestResult-object)
 
 The TestResult object is added to a private collection within the TestResults object.
 

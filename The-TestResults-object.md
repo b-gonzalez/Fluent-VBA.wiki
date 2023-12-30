@@ -14,16 +14,54 @@ The CheckTest method always raises the TestCompleted event. The TestPassed and T
 
 If Result is true, the TestPassed user-defined event is raised. Otherwise, the TestFailed user-defined event is raised.
 
-## NewEnum
+#Item property
 
-The NewEnum method is used to enable custom iteration of the TestResult objects held by TestResults. In order for this to work, this required manually exporting the .cls file, applying the `Attribute NewEnum.VB_UserMemId = -4` attribute, and reimporting the file to the VBA project. With this attribute working, code can now be written like in the example below:
+The TestResults object has an item property. This Property returns TestResult objects if provided with an index (one-index based). While this property can be referenced explicitly, the Item property implements the `Attribute Item.VB_UserMemId = 0` directive. So it does not need to be referenced explicitly since it is the default member. You can see that in the examples below:
 
 ```vba
 Option Explicit
 
-Sub subby()
+Sub subby1()
     Dim fluent As cFluent
     Dim tr As cTestResult
+    Dim i As Long
+    
+    Set fluent = New cFluent
+    
+    fluent.TestValue = 10
+    
+    fluent.Should.Be.EqualTo 10
+    fluent.Should.Be.GreaterThan 9
+    
+    'Iterate through TestResult objects using for loop with explicit Items property
+    
+    With fluent.Meta.TestResults
+        For i = 1 To .Count
+            Debug.Assert .Item(i).Result
+        Next i
+    End With
+
+    'Iterate through TestResult objects using for loop with using Items property as default member
+    
+    With fluent.Meta.TestResults
+        For i = 1 To .Count
+            Debug.Assert .Result
+        Next i
+    End With
+End Sub
+```
+
+## NewEnum
+
+The NewEnum method is used to enable custom iteration of the TestResult objects held by TestResults. In order for this to work, this required manually exporting the .cls file, applying the `Attribute NewEnum.VB_UserMemId = -4` directive, and reimporting the file to the VBA project. With this attribute working, code can now be written like in the example below:
+
+```vba
+Option Explicit
+
+Sub subby2()
+    Dim fluent As cFluent
+    Dim tr As cTestResult
+    Dim i As Long
     
     Set fluent = New cFluent
     
@@ -32,13 +70,12 @@ Sub subby()
     fluent.Should.Be.EqualTo 10
     fluent.Should.Be.GreaterThan 9
 
+    'Iterate through tests using for each loop
+    
     For Each tr In fluent.Meta.TestResults
         Debug.Assert tr.Result
     Next tr
-    
-    Debug.Print "Finished!"
 End Sub
-
 ```
 
 The TestResults object is accessible through the Meta object's getTestResults method. Once you assign this object to a variable that's declared with WithEvents, you can listen to the events in the TestResults object. You can see an example of how the to use these user-defined events using the UserDefinedEventExample in mTests. This creates an instance of the zUDE class which implements and raises these user-defined events.

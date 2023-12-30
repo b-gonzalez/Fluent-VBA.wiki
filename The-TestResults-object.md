@@ -23,7 +23,6 @@ Option Explicit
 
 Sub subby1()
     Dim fluent As cFluent
-    Dim tr As cTestResult
     Dim i As Long
     
     Set fluent = New cFluent
@@ -61,7 +60,6 @@ Option Explicit
 Sub subby2()
     Dim fluent As cFluent
     Dim tr As cTestResult
-    Dim i As Long
     
     Set fluent = New cFluent
     

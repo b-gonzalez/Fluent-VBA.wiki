@@ -14,7 +14,7 @@ The CheckTest method always raises the TestCompleted event. The TestPassed and T
 
 If Result is true, the TestPassed user-defined event is raised. Otherwise, the TestFailed user-defined event is raised.
 
-#Item property
+## Item property
 
 The TestResults object has an item property. This Property returns TestResult objects if provided with an index (one-index based). While this property can be referenced explicitly, the Item property implements the `Attribute Item.VB_UserMemId = 0` directive. So it does not need to be referenced explicitly since it is the default member. You can see that in the examples below:
 
@@ -34,17 +34,17 @@ Sub subby1()
     
     'Iterate through TestResult objects using for loop with explicit Items property
     
-    With fluent.Meta.TestResults
-        For i = 1 To .Count
-            Debug.Assert .Item(i).Result
-        Next i
-    End With
+    With fluent.Meta
+        With .TestResults
+            For i = 1 To .Count
+                Debug.Assert .Item(i).Result
+            Next i
+        End With
 
     'Iterate through TestResult objects using for loop with using Items property as default member
     
-    With fluent.Meta.TestResults
-        For i = 1 To .Count
-            Debug.Assert .Result
+        For i = 1 To .TestResults.Count
+            Debug.Assert .TestResults(i).Result
         Next i
     End With
 End Sub

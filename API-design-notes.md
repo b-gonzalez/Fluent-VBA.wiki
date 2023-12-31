@@ -6,7 +6,7 @@ Previously in order for the tests to stop on the line they fail on, they had to 
 
 You can listen to the TestFailed event in the Tests object to do this. After that's done, you would have to work through the call stack to find the line the test failed on. the zUDE class module shows examples of how to do this. You can read more about how to do that with the Tests object [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-Tests-object)
 
-Tests is also iterable. So you can iterate through Tests using either a for loop or a for each loop with a Test object. From there, you'd Debug.Assert the Result property of the cTest object. All of the main tests have been updated to use both for and for each loops for this. You can see examples of both [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-Tests-object#newenum).
+Tests is also iterable. So you can iterate through Tests using either a for loop or a for each loop with a Test object. From there, you'd Debug.Assert the Result property of the cTest object. All of the main tests have been updated to use both for and for each loops for this. You can see examples of the for loop [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-Tests-object#item-property) and the for each loop [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-Tests-object#newenum).
 
 ## Auto-instancing objects in the API
 

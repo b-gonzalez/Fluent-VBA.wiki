@@ -4,9 +4,9 @@ There's a few things related to API design I'd like to discuss. So I thought I'd
 
 Previously in order for the tests to stop on the line they fail on, they had to be used with VBA's Debug.Assert. All of the tests I've written are written to use Debug.Assert. There are now multiple ways to check if a test has failed without using Debug.Assert on each line.
 
-You can listen to the TestFailed event in the TestResults object to do this. After that's done, you would have to work through the call stack to find the line the test failed on. the zUDE class module shows examples of how to do this. You can read more about how to do that with the TestResults object [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-TestResults-object)
+You can listen to the TestFailed event in the Tests object to do this. After that's done, you would have to work through the call stack to find the line the test failed on. the zUDE class module shows examples of how to do this. You can read more about how to do that with the Tests object [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-Tests-object)
 
-TestResults is also iterable. So you can iterate through TestResults using a cTestResult object. From there, you'd Debug.Assert the Result property of the cTestResult object. All of the main tests have been updated to use this. You can see an example [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-TestResults-object#newenum).
+Tests is also iterable. So you can iterate through Tests using a cTests object. From there, you'd Debug.Assert the Result property of the cTests object. All of the main tests have been updated to use this. You can see an example [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-Tests-object#newenum).
 
 ## Auto-instancing objects in the API
 

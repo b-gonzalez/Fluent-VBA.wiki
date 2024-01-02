@@ -27,6 +27,4 @@ If you want to create an Office file containing the Fluent VBA code manually you
 
 1. First you need to drag and drop the files from the Source directory into the VBE for the Office file you want to contain the Fluent VBA code (e.g. Excel, Access, etc.)
 
-2. Secondly, you need to add all of Fluent VBA's dependencies in the Visual Basic Editor (VBE). Fluent VBA has the following dependencies:
-
-* Microsoft Scripting Runtime
+2. Secondly, you need to Fluent VBA's library references in the Visual Basic Editor (VBE). Fluent VBA currently only has Microsoft Scripting Runtime as a reference. 

@@ -23,4 +23,10 @@ The files are now in the distribution folder. The file that builds the distribut
 
 # Building your own distribution files manually
 
-If you want to create an Office file containing the Fluent VBA code manually yourself, you can do that as well. All you need to do is drag and drop the code from the source directory into the VBE for the Office file you want to contain the Fluent VBA code.
+If you want to create an Office file containing the Fluent VBA code manually yourself, you can do that as well. In order to do this you need to do two things: 
+
+1. First you need to drag and drop the files from the Source directory into the VBE for the Office file you want to contain the Fluent VBA code (e.g. Excel, Access, etc.)
+
+2. Secondly, you need to add all of Fluent VBA's dependencies in the Visual Basic Editor (VBE). Fluent VBA has the following dependencies:
+
+* Microsoft Scripting Runtime

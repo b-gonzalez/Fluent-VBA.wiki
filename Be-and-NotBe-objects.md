@@ -22,14 +22,16 @@ Checks to see if the test value is greater than or equal to the value provided t
 
 ## InDataStructure()
 
-Checks to see if the test value is located in a data structure provided to this method. The current supported data structures include:
+Checks to see if the test value is located in a data structure provided to this method. The current data structures I've confirmed are supported (and have written tests for) include:
 
 1. Arrays: jagged arrays, single dimensional, two dimensional and three-dimensional. More dimensions may be supported but three dimensions were as far as I tested. 
 2. Collections
 3. Dictionaries
 4. Arraylist
 
-In data structure can also search for this value in nested data structures. It can use recursive or iterative methods to check for a value in nested data structures. It uses recursive by default but it can be changed to use an iterative function. This can be done by setting the optional method parameter in the function to the value `flItertive`
+Under the hood, InDataStructure uses a helper method that checks whether the DataStructure parameter provided is iterable. If the iteration attempt does not raises any errors, then the method return true. Otherwise it returns false. Future version of Fluent VBA may incorporate tests for different data structures.
+
+In data structure can also search for the test value in nested data structures. It can use recursive or iterative methods to check for a value in nested data structures. It uses recursive by default but it can be changed to use an iterative function. This can be done by setting the optional method parameter in the function to the value `flItertive`
 
 **Note:** For the dictionary object, InDataStructure checks the `items` property by default. If you need to check for the keys, explicitly reference the `keys` property when the dictionary is provided to InDataStructure.
 

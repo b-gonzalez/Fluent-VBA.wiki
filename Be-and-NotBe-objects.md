@@ -4,6 +4,10 @@ The cBe and cNotBe objects both implement the IBe interface. I will provide a br
 
 Checks to see if the test value is between a range of values provided to the method.
 
+## Erroneous()
+
+Checks to see if the test value evaluates to an error
+
 ## EqualTo()
 
 Checks to see if the test value is equal to the value provided in the method. Checks for strict equality by default. Truthyness can be checked for by the function by using the ApproximatelyEqual property in the cMeta object. 

@@ -10,6 +10,8 @@ This script is used to create the distribution archive file from the distributio
 
 This script is used to create the distribution files that are in the distribution directory. This is mostly done using COM APIs. As a result of that, the script may not be usable on macs. I am currently looking into alternatives for this using OpenXML. You can see a discussion of this in "Create Office Files OpenXML" in the next section.
 
+**NOTE**: This script requires "Trust access to the VBA project object model" to be enabled on Excel, PowerPoint, and Word (Access does not require this.) Without this setting enabled, the step that imports the .bas and .cls files from the source directory will fail.
+
 ## Create Office Files OpenXML
 
 This is a draft of a new script that can be used to make the distribution files. This script mainly uses the OpenXML .NET library using C# code that's compiled in PowerShell to accomplish this. The script is still a work in progress. But I've done testing on xlsm, docm, and pptm files and they all appear to be working as expected. However, additional work is needed. For additional details, please see the "OpenXML with C#" section in the "other topics" section.

@@ -2,7 +2,7 @@ The cBe and cNotBe objects both implement the IBe interface. I will provide a br
 
 ## Between()
 
-Checks to see if the test value is between a range of values provided to the method.
+Checks to see if the test value is between two testing inputs (lowerVal, higherVal) provided to the method.
 
 ## Erroneous()
 
@@ -49,4 +49,4 @@ Checks to see if the test value is one a list of values provided to provided to 
 
 ## Something()
 
-Checks to see if an object is not nothing. Using this method or more natural than using VBA's double negative `If Not object is Nothing then` pattern
+Checks to see if an object is not nothing. Using this method or more natural than using VBA's double negative `Not object is Nothing` pattern

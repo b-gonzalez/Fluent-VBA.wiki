@@ -52,7 +52,7 @@ Sub subby1()
 End Sub
 ```
 
-## NewEnum
+## NewEnum property
 
 The NewEnum method is used to enable custom iteration of the Test objects held by Tests. In order for this to work, this required manually exporting the .cls file, applying the `Attribute NewEnum.VB_UserMemId = -4` directive, and reimporting the file to the VBA project. With this attribute working, code can now be written like in the example below:
 

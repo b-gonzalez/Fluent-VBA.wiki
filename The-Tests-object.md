@@ -2,7 +2,9 @@ The Tests object contains a few methods and three user-defined events.
 
 In addition to a constructor, it implements a CheckTest method and a NewEnum method.
 
-And the events that it implements are called TestCompleted, TestPassed, and TestFailed.
+And the events that it implements are called TestCompleted, TestPassed, TestFailed, and TestUnexpected.
+
+# Properties and methods
 
 ## CheckTest method
 
@@ -77,3 +79,21 @@ End Sub
 ```
 
 The Test object is accessible through the Meta object's getTests method. Once you assign this object to a variable that's declared with WithEvents, you can listen to the events in the Tests object. You can see an example of how the to use these user-defined events using the UserDefinedEventExample in mTests. This creates an instance of the zUDE class which implements and raises these user-defined events.
+
+# Events
+
+## TestCompleted
+
+This event is always raised for every test.
+
+## TestPassed
+
+This event is raised if the test result is True
+
+## TestFailed
+
+This event is raised if the test result is False
+
+## TestUnexpected
+
+This event is used for development purposes. It is only raised if the test result is neither True or False (which should never happen).

@@ -6,16 +6,6 @@ And the events that it implements are called TestCompleted, TestPassed, TestFail
 
 # Properties and methods
 
-## CheckTest method
-
-The CheckTest method takes one parameter called Test which is a Test object. You can read more about Test objects [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-Test-object)
-
-The Test object is added to a private collection within the Tests object.
-
-The CheckTest method always raises the TestCompleted event. The TestPassed and TestFailed method will be raised conditionally based on the value of Test's  Result property.
-
-If Result is true, the TestPassed user-defined event is raised. Otherwise, the TestFailed user-defined event is raised.
-
 ## Item property
 
 The Tests object has an item property. This Property returns Test objects if provided with an index (one-index based). While this property can be referenced explicitly, the Item property implements the `Attribute Item.VB_UserMemId = 0` directive. So it does not need to be referenced explicitly since it is the default member. You can see that in the examples below:
@@ -79,6 +69,16 @@ End Sub
 ```
 
 The Test object is accessible through the Meta object's getTests method. Once you assign this object to a variable that's declared with WithEvents, you can listen to the events in the Tests object. You can see an example of how the to use these user-defined events using the UserDefinedEventExample in mTests. This creates an instance of the zUDE class which implements and raises these user-defined events.
+
+## CheckTest method
+
+The CheckTest method takes one parameter called Test which is a Test object. You can read more about Test objects [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-Test-object)
+
+The Test object is added to a private collection within the Tests object.
+
+The CheckTest method always raises the TestCompleted event. The TestPassed and TestFailed method will be raised conditionally based on the value of Test's  Result property.
+
+If Result is true, the TestPassed user-defined event is raised. Otherwise, the TestFailed user-defined event is raised.
 
 # Events
 

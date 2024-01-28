@@ -1,8 +1,8 @@
-The Tests object contains a few methods and three user-defined events. 
+The Tests class contains a few properties and methods and four user-defined events. 
 
-In addition to a constructor, it implements a CheckTest method and a NewEnum method.
+In addition to a constructor, it implements an items property, a NewEnum property, and a CheckTest method.
 
-And the events that it implements are called TestCompleted, TestPassed, TestFailed, and TestUnexpected.
+And the events that it implements are  TestCompleted, TestPassed, TestFailed, and TestUnexpected.
 
 # Properties and methods
 

@@ -1,4 +1,4 @@
-The cFluent and cFluentOf objects are both fluent objects that the user can create an instance of. They are mostly the same. The main difference is how the testing value is set.
+The cFluent and cFluentOf classes can both be used to create fluent objects that the user can create an instance of. They are mostly the same. The main difference is how the testing value is set.
 
 # Difference between cFluent and cfluentOf objects
 

@@ -1,6 +1,6 @@
-# The cPrinting object
+# The cPrinting class
 
-The printing object has various properties and methods related to printing the results of the tests. I will discuss them in detail below:
+The printing class has various properties and methods related to printing the results of the tests. I will discuss them in detail below:
 
 ## Default printing value
 

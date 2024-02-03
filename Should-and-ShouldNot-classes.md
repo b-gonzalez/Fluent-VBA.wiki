@@ -1,4 +1,4 @@
-The cShould and cShoultNot objects both implement the IShould interface. The interface is returned by both the cFluent and cFluentOf objects for the Should and ShouldNot objects that each class implements. I will provide a breakdown of the properties and methods in each interface below:
+The cShould and cShoultNot classes both implement the IShould interface. The interface is returned by both the cFluent and cFluentOf classes for the Should and ShouldNot objects that each class implements. I will provide a breakdown of the properties and methods in each interface below:
 
 ## Be
 

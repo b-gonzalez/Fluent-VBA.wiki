@@ -1,4 +1,4 @@
-The cBe and cNotBe objects both implement the IBe interface. I will provide a breakdown of the methods in each interface below. If the methods pass the test, they will return true. Otherwise they will return false. The value returned may be negated if the cNotBe object was used.
+The cBe and cNotBe classes both implement the IBe interface. I will provide a breakdown of the methods in each interface below. If the methods pass the test, they will return true. Otherwise they will return false. The value returned may be negated if the cNotBe object was used.
 
 ## Between()
 

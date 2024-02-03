@@ -1,4 +1,4 @@
-This page will discuss the various properties and methods in the cMeta object:
+This page will discuss the various properties and methods in the cMeta class:
 
 ## ApproximateEqual
 

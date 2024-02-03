@@ -1,4 +1,4 @@
-The Test object is an object meant to store attributes from each unit test that a fluent object executes. It has four properties: ActualValue, ExpectedValue, FluentPath, and Result
+The Test class is used to store attributes from each unit test that a fluent object executes. It has six properties that I discuss below.
 
 ## TestingValue
 

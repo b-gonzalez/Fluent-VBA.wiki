@@ -98,4 +98,4 @@ This event is raised if the test result is False
 
 ## TestUnexpected
 
-This event is used for development purposes. It is only raised if the test result is neither True or False (which should never happen).
+This event is raised if the testing value is Null.

@@ -6,7 +6,7 @@ The main difference between cFluent and cFluentOf objects is how the test value 
 
 cFluent objects have an explicit testValue property in its public interface. An example of that may look like this:
 
-`dim Fluent as cFluent`
+`dim Fluent as IFluent`
 
 `set Fluent = new cFluent`
 
@@ -14,7 +14,7 @@ cFluent objects have an explicit testValue property in its public interface. An 
 
 cFluentOf objects use a .Of() method to provide the test value in its public interface.
 
-`dim FluentOf as cFluentOf`
+`dim FluentOf as IFluentOf`
 
 `set FluentOf = new cFluentOf`
 

@@ -1,10 +1,10 @@
 The cBe and cNotBe classes both implement the IBe interface. I will provide a breakdown of the methods in each interface below. If the methods pass the test, they will return true. Otherwise they will return false. The value returned may be negated if the cNotBe object was used.
 
-## Alphabetic
+## Alphabetic()
 
 Checks to see if the test value is alphabetic.
 
-## Alphanumeric
+## Alphanumeric()
 
 Checks to see if the test value is alphanumeric.
 
@@ -28,7 +28,7 @@ Checks to see if the testValue is greater than the value provided to the method.
 
 Checks to see if the test value is greater than or equal to the value provided to the method.
 
-## IdneticalTo
+## IdneticalTo()
 
 Checks to see if the data structure provided as a test value is identical to the data structure provided as the test input.
 

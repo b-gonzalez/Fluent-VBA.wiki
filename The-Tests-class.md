@@ -1,12 +1,12 @@
-The Tests class contains a few properties and methods and four user-defined events. 
-
-In addition to a constructor, it implements an items property, a NewEnum property, and a CheckTest method.
-
-And the events that it implements are  TestCompleted, TestPassed, TestFailed, and TestUnexpected.
+The Tests class contains properties, methods and user-defined events. 
 
 The Tests property is not capable of implementing an interface.
 
 # Properties and methods
+
+## Count property
+
+Returns the count associated with the number of Test objects
 
 ## Item property
 
@@ -72,6 +72,10 @@ End Sub
 
 The Test object is accessible through the Meta object's getTests method. Once you assign this object to a variable that's declared with WithEvents, you can listen to the events in the Tests object. You can see an example of how the to use these user-defined events using the UserDefinedEventExample in mTests. This creates an instance of the zUDE class which implements and raises these user-defined events.
 
+## TestDictCounter property
+
+This property contains a dictionary that keeps track of how many times each testing function has been run.
+
 ## CheckTest method
 
 The CheckTest method takes one parameter called Test which is a Test object. You can read more about Test objects [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-Test-object)
@@ -81,6 +85,10 @@ The Test object is added to a private collection within the Tests object.
 The CheckTest method always raises the TestCompleted event. The TestPassed and TestFailed method will be raised conditionally based on the value of Test's  Result property.
 
 If Result is true, the TestPassed user-defined event is raised. Otherwise, the TestFailed user-defined event is raised.
+
+## ResetCounter method
+
+Resets the counter associated with the testing objects to zero.
 
 # Events
 

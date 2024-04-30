@@ -1,5 +1,13 @@
 The cBe and cNotBe classes both implement the IBe interface. I will provide a breakdown of the methods in each interface below. If the methods pass the test, they will return true. Otherwise they will return false. The value returned may be negated if the cNotBe object was used.
 
+## Alphabetic
+
+Checks to see if the test value is alphabetic.
+
+## Alphanumeric
+
+Checks to see if the test value is alphanumeric.
+
 ## Between()
 
 Checks to see if the test value is between two testing inputs (lowerVal, higherVal) provided to the method.
@@ -19,6 +27,12 @@ Checks to see if the testValue is greater than the value provided to the method.
 ## GreaterThanOrEqualTo()
 
 Checks to see if the test value is greater than or equal to the value provided to the method.
+
+## IdneticalTo
+
+Checks to see if the data structure provided as a test value is identical to the data structure provided as the test input.
+
+For IdenticalTo to evaluate to true, the data structure type, the data structure elements, and the order of those elements must all match.
 
 ## InDataStructure()
 
@@ -42,6 +56,10 @@ Checks to see if the test value is less than the value provided to the method.
 ## LessThanOrEqualTo()
 
 Checks to see if the test value is less than or equal to the value provided to the method.
+
+## Numeric
+
+Check to see if the test value is numeric.
 
 ## OneOf()
 

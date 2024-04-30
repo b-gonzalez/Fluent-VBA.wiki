@@ -4,6 +4,8 @@ In addition to a constructor, it implements an items property, a NewEnum propert
 
 And the events that it implements are  TestCompleted, TestPassed, TestFailed, and TestUnexpected.
 
+The Tests property is not capable of implementing an interface.
+
 # Properties and methods
 
 ## Item property

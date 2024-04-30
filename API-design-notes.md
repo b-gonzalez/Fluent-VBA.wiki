@@ -50,7 +50,9 @@ As I noted earlier, internally cFluent was kind of a mess. I ended up needing to
 
 To work around these problems, I made some changes to the API. The class that was previously cFluent was renamed to cUnit. Two new classes were added: cFluent and cFluentOf. The functionality that was previously used by the IFluent and IFluentOf interfaces in cUnit was removed. And that functionality was implemented in the cFluent and cFluentOf classes. I also removed the previous interfaces that were needed to work with cUnit.
 
-Casting between the cFluent and cFluentOf objects is now not possible. So the data of one object can no longer be used and shared by two different interfaces. I also think that separating it out into different classes simplifies the design. While the initial implementation didn't take advantage of the simplified design, the new version now does. The current version uses cFluent and cFluentOf much like IFluent and IFluentOf were used initially. The design is now simplified but casting is not possible. There is slightly more complexity with users needing to know and instantiate two objects instead of one. But that complexity is outweighed by the benefits imo.
+Casting between the cFluent and cFluentOf objects is now not possible. So the data of one object can no longer be used and shared by two different interfaces. I also think that separating it out into different classes simplifies the design. While the initial implementation didn't take advantage of the simplified design, the new version now does. The current version uses cFluent and cFluentOf much like IFluent and IFluentOf were used initially.
+
+I made an update to the internal API to add interfaces to every class where possible. So now cFluent and cFluentOf implement IFluent and IFluentOf interfaces just like cFluent did originally.
 
 ## addFluentPathNew
 

@@ -2,29 +2,15 @@
 
 The printing class has various properties and methods related to printing the results of the tests. I will discuss them in detail below:
 
-## Default printing value
-
-The default value printed by the test is something I call the "fluent path". The fluent path is the chain of objects / methods that were invoked to reach the testing method. So if the specific path taken was something like
-
-`Fluent.TestValue = 5`
-
-`Fluent.Should.Be.EqualTo(5)`
-
-Then the string returned by the FluentPath for printing will be:
-
-`Should be Equal To 5. Acutual: 5`
-
 ## TestName property
 
 The testName is used to give a test name to the tests. When the testName property is assigned a non-blank value, it's value is concatenated to the fluentPath that's printed. So if you had code like this:
 
-`Value.Meta.Printing.Testname = "Result"`
-
-`Value.Of(5).Should.Be.EqualTo(5)`
+`Value.Of(True).Should.Be.EqualTo(True)`
 
 Then the string returned by the FluentPath for printing will be:
 
-`Result Should be Equal To 5. Actual: 5`
+`Testing value: True; Testing input: True; Expectation: Testing value should be equal to True; Result: True`
 
 ## Category property
 

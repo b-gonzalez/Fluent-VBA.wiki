@@ -4,29 +4,11 @@ The printing class has various properties and methods related to printing the re
 
 ## TestName property
 
-The testName is used to give a test name to the tests. When the testName property is assigned a non-blank value, it's value is concatenated to the fluentPath that's printed. So if you had code like this:
-
-`Value.Of(True).Should.Be.EqualTo(True)`
-
-Then the string returned by the FluentPath for printing will be:
-
-`Testing value: True; Testing input: True; Expectation: Testing value should be equal to True; Result: True`
+The testName is used to give a test name to the tests. If provided, this value will be used in both the PrintToSheet and PrintToImmediate methods in cPrinting.
 
 ## Category property
 
-The category can be used to set an optional category for the tests. This can be useful if you'd like to assign a category to group various tests. Or if you'd like to provide an additional description to the tests. Or both. This value is concatenated to the Fluent Path. So if you had code like this:
-
-`Fluent.Meta.Printing.Category = "Example 1"`
-
-`Fluent.Meta.Printing.TestName = "Result"`
-
-`Fluent.TestValue = 5`
-
-`Fluent.Should.Be.EqualTo(5)`
-
-Then the string returned by the FluentPath for printing will be:
-
-`Example 1 - Result should be Equal To 5. Acutual: 5`
+The category can be used to set an optional category for the tests. If provided, this value will be used in both the PrintToSheet and PrintToImmediate methods in cPrinting.
 
 ## PassedMessage
 

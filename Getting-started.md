@@ -6,7 +6,7 @@ Once you have the file open, the easiest way to get started with Fluent VBA is t
 
 # cFluent and cFluentOf objects
 
-To see more about the difference between cFluent and cFluentOf objects, you can see more details [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/cFluent-and-cFluentOf-objects)
+To see more about the difference between cFluent and cFluentOf objects, you can see more details [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/cFluent-and-cFluentOf-classes)
 
 # Fluent VBA tests
 

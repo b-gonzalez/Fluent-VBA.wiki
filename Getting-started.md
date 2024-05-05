@@ -14,4 +14,4 @@ Since Fluent VBA is a unit testing library, it can be used (and is used) to test
 
 # Fluent VBA in external projects
 
-To see more about using Fluent VBA in external projects, you can see more details [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/External-projects)
+To see more about using Fluent VBA in external projects, you can see more details [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/External-projects-and-distribution-files)

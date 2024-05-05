@@ -4,7 +4,7 @@ You can get started by downloading the most recent release on the main page. The
 
 Once you have the file open, the easiest way to get started with Fluent VBA is to create a new instance of the cFluent of cFluentOf objects like I show in the homepage. You can look at the tests in mTests.bas to get an idea of the different methods and objects in the Fluent VBA API. You can also read the documentation on GitHub
 
-# cFluent and cFluentOf objects
+# cFluent and cFluentOf classes
 
 To see more about the difference between cFluent and cFluentOf objects, you can see more details [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/cFluent-and-cFluentOf-classes)
 

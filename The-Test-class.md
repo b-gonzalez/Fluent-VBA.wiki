@@ -54,6 +54,10 @@ A string property that allows a testing name to be associated with a Fluent or F
 
 A variant property containing the testing value that was used within a test.
 
+## TestingValueSet
+
+A boolean property that indicates whether a test value has been set. It returns true if it has and false otherwise.
+
 ## TestingInput
 
 A variant property containing the testing input that was used with a testing method.

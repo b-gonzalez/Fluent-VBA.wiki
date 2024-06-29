@@ -30,7 +30,7 @@ A boolean property that indicates whether a test object was created by one of th
 
 A boolean property containing the value for the result of the test.
 
-## StrTestValue() 
+## StrTestValue
 
 A string property that is a string representation of the testing value
 

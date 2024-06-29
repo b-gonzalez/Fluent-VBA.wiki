@@ -2,6 +2,10 @@ The Test class is used to store attributes from each unit test that a fluent obj
 
 **Note**: Most tests have one testing input. But some have none (e.g. [Something](https://github.com/b-gonzalez/Fluent-VBA/wiki/Be-and-NotBe-objects#something)) and some have more than one e.g. ([Between](https://github.com/b-gonzalez/Fluent-VBA/wiki/Be-and-NotBe-objects#between))
 
+## Category
+
+A string property that allows a testing category to be associated with a Fluent or FluentOf object.
+
 ## FluentPath
 
 A string property containing the value for the fluent path that was used within a test.
@@ -9,6 +13,10 @@ A string property containing the value for the fluent path that was used within 
 ## Function name
 
 A string property that holds the name of the function that was used in the fluent path.
+
+## HasEmpty
+
+A boolean property that indicates whether a test object's result property is empty
 
 ## HasNull
 
@@ -28,7 +36,7 @@ A boolean property that indicates whether a test object was created by one of th
 
 ## Result
 
-A boolean property containing the value for the result of the test.
+A variant property containing the value for the result of the test.
 
 ## StrTestValue
 
@@ -37,6 +45,10 @@ A string property that is a string representation of the testing value
 ## StrTestInput
 
 A string property that is a string representation of the testing (if applicable)
+
+## TestName
+
+A string property that allows a testing name to be associated with a Fluent or FluentOf object.
 
 ## TestingValue
 

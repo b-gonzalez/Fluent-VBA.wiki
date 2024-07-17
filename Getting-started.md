@@ -1,5 +1,3 @@
-# Getting started
-
 You can get started by downloading the most recent release on the main page. The release will have Fluent VBA packaged in four Office files: Excel, Word, PowerPoint, and Access. Use whatever file is most appropriate for the application you intend to work with.
 
 You can see various examples of how to use Fluent VBA in the A Tour of Fluent VBA section [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/A-Tour-of-Fluent-VBA).

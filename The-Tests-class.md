@@ -60,17 +60,13 @@ End Sub
 
 If this property is set to true and the user is listening to a DuplicateTest event, that event will not be raised.
 
-### TestDictCounter property
+### TestingInfo property
 
-This property contains a dictionary that contains nested dictionaries that keeps track of how many times: 
+Returns a TestingInfo object
 
-1. Each testing function has been run ("count")
+### TestStrings property
 
-2. Each test has passed ("passed")
-
-3. Each test has failed ("failed")
-
-4. Each test has a null or empty value ("unexpected")
+Returns a TestStrings object
 
 ## Methods
 
@@ -94,9 +90,9 @@ If Result is true, the TestPassed user-defined event is raised. Otherwise, the T
 
 Resets the counter associated with the testing objects to zero.
 
-### ResetTestDictCounter method
+### ResetTestingInfo method
 
-Creates a new instance of the TestDictCounter and resets all of properties that were previously associated with it.
+Creates a new instance of the TestingInfo and resets all of the data that was associated with it to zero.
 
 Resets the counter associated with the testing objects to zero.
 

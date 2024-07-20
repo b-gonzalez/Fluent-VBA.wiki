@@ -56,34 +56,6 @@ Sub subby1()
 End Sub
 ```
 
-### NewEnum property
-
-The NewEnum method is used to enable custom iteration of the Test objects held by Tests. In order for this to work, this required manually exporting the .cls file, applying the `Attribute NewEnum.VB_UserMemId = -4` directive, and reimporting the file to the VBA project. With this attribute working, code can now be written like in the example below:
-
-```vba
-Option Explicit
-
-Sub subby2()
-    Dim fluent As cFluent
-    Dim Test As cTest
-    
-    Set fluent = New cFluent
-    
-    fluent.TestValue = 10
-    
-    fluent.Should.Be.EqualTo 10
-    fluent.Should.Be.GreaterThan 9
-
-    'Iterate through tests using for each loop
-    
-    For Each tr In fluent.Meta.Tests
-        Debug.Assert Test.Result
-    Next tr
-End Sub
-```
-
-The Test object is accessible through the Meta object's getTests method. Once you assign this object to a variable that's declared with WithEvents, you can listen to the events in the Tests object. You can see an example of how the to use these user-defined events using the UserDefinedEventExample in mTests. This creates an instance of the zUDE class which implements and raises these user-defined events.
-
 ### SkipDupCheck property
 
 If this property is set to true and the user is listening to a DuplicateTest event, that event will not be raised.

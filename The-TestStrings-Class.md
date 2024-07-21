@@ -16,8 +16,14 @@ A Boolean property that indicates whether the test value and test input should b
 
 ### CleanStringDict property
 
+A dictionary that contains the key-value pairs that are used to clean the strings.
+
 ## Methods
 
 ### AddToCleanStringDict
 
+A sub that allows the user to add custom key-value pairs for cleaned strings. 
+
 ### CleanString
+
+A function that allows the user to explicitly clean the strings. With this function, the user can do string cleaning explicitly. Most of the clean string functionality is done implicitly.

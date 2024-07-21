@@ -6,7 +6,7 @@ The printing property returns a cPrinting object. This object is responsible for
 
 ## Tests property
 
-The Tests property returns a cTests object. This object is responsible for holding attributes related to the tests in the library.  You can read more about the Tests object [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-TestResult-object)
+The Tests property returns a cTests object. This object is responsible for holding attributes related to the tests in the library.  You can read more about the Tests object [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-Tests-class)
 
 ## ToString property
 

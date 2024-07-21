@@ -62,7 +62,7 @@ If this property is set to true and the user is listening to a DuplicateTest eve
 
 ### TestingInfo property
 
-Returns a TestingInfo object
+Returns a TestingFunctionsInfo object. You can read more about TestingFunctionsInfo [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-TestingFunctionsInfo-class)
 
 ### TestStrings property
 

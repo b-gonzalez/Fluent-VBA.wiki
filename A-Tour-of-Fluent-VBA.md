@@ -222,7 +222,7 @@ Sub aTourOfFluentVBA()
     
     '//If you wanted to see the output in an Excel spreadsheet, you could do that like so:
     
-'    testFluent.Meta.Printing.PrintToSheet
+    testFluent.Meta.Printing.PrintToSheet
     
     Debug.Print "All tests finished!"
 End Sub

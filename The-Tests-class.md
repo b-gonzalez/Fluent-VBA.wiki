@@ -66,7 +66,7 @@ Returns a TestingInfo object
 
 ### TestStrings property
 
-Returns a TestStrings object. You can read more about TestStrings here.
+Returns a TestStrings object. You can read more about TestStrings [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-TestStrings-Class).
 
 ## Methods
 

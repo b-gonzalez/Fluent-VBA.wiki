@@ -10,4 +10,4 @@ The Tests property returns a cTests object. This object is responsible for holdi
 
 ## ToString property
 
-The ToString property returns a cToString object. This object is responsible for holding properties and methods related to certain string operations like wrapping strings. You can read more about the ToString object here
+The ToString property returns a cToString object. This object is responsible for holding properties and methods related to certain string operations like wrapping strings. You can read more about the ToString object [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/The-ToString-class)

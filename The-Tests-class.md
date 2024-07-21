@@ -66,7 +66,7 @@ Returns a TestingInfo object
 
 ### TestStrings property
 
-Returns a TestStrings object
+Returns a TestStrings object. You can read more about TestStrings here.
 
 ## Methods
 

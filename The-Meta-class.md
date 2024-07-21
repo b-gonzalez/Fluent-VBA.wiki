@@ -11,7 +11,3 @@ The Tests property returns a cTests object. This object is responsible for holdi
 ## ToString property
 
 The ToString property returns a cToString object. This object is responsible for holding properties and methods related to certain string operations like wrapping strings. You can read more about the ToString object here
-
-## Utilities property
-
-The Utilities property returns a cUtilities object. This object is responsible for holding utility methods that don't fit anywhere else in the library.  You can read more about the Utilities object here

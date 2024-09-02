@@ -1,3 +1,5 @@
+# Arguments for Fluent VBA
+
 Fluent VBA has a few different advantages over other VBA unit testing libraries. I will list some of the advantages below:
 
 * All of the class modules in Fluent VBA are PublicNotCreatable. This allows Fluent VBA code to be used in external projects.
@@ -27,3 +29,7 @@ Fluent VBA has a few different advantages over other VBA unit testing libraries.
 1. Another tier is the positive and negative documentation tests. These testing results are used to incorporate all of the Not objects in the testing and ensure that the outputs for all of the inputs are as expected. Both testing methods `Debug.Assert` each individual test. In addition to that, both testing methods use a For and two For-Each loops using Test objects to validate the expected results and various testing attributes.
 
 1. The final tier is a user-defined events tier. This tier taps into user-defined events raised by Fluent VBA's Test object and ensures that the output is as expected and matches the output from the other tiers.
+
+# Arguments for other unit testing frameworks
+
+I think it may still be in development. But Rubberduck VBA will eventually deploy with mocking capabilities. So if you'd like to test workflows that test something like displaying a messagebox, the Rubberduck debugger will be better for those scenarios.

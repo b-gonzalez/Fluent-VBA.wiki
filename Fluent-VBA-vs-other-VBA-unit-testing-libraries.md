@@ -10,6 +10,8 @@ Fluent VBA has a few different advantages over other VBA unit testing libraries.
 
 * Fluent VBA is the only unit testing library for VBA that provides two similar (but distinct) testing APIs. 
 
+* Fluent VBA is the only unit testing library (AFAIK) that returns non-boolean values (null and empty)
+
 * Fluent VBA has three tiers of testing that are used in the 1,500+ tests that it uses to test itself:
 
 1. One tier is the cFluent and Fluent objects that all the tests incorporate for the library to test itself. All of the tests uses both objects to ensure the output is as expected.

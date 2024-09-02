@@ -24,9 +24,9 @@ Fluent VBA has a few different advantages over other VBA unit testing libraries.
 
 * Fluent VBA is (AFAIK) the most extensively unit testing library written in VBA.
 
-* Fluent VBA has three tiers of testing that are used in the 1,500+ tests that it uses to test itself:
+* There are three tiers of testing that are used in the 1,500+ tests that the library uses to test itself:
 
-1. One tier is the cFluent and Fluent objects that all the tests incorporate for the library to test itself. All of the tests uses both objects to ensure the output is as expected.
+1. One tier is the cFluent and cFluentOf objects that all the tests incorporate for the library to test itself. All of the tests uses both objects to ensure the output is as expected.
 
 1. Another tier is the positive and negative documentation tests. These testing results are used to incorporate all of the Not objects in the testing and ensure that the outputs for all of the inputs are as expected. Both testing methods `Debug.Assert` each individual test. In addition to that, both testing methods use a For and two For-Each loops using Test objects to validate the expected results and various testing attributes.
 

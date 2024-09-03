@@ -36,4 +36,6 @@ Fluent VBA has a few different advantages over other VBA unit testing libraries.
 
 # Arguments for other unit testing frameworks
 
-I think it may still be in development. But Rubberduck VBA will eventually deploy with mocking capabilities. So if you'd like to test workflows that test something like displaying a messagebox, the Rubberduck debugger will be better for those scenarios.
+## Rubberduck VBA Unit Testing
+
+Rubberduck VBA has a Fakes API that has some interesting properties. E.g. you can create a test that fakes a msgbox without actually displaying it. That is not something Fluent VBA is capable of doing. You can read more about Rubberduck VBA's Fakes API [here](https://rubberduckvba.blog/2022/11/26/rubberduck-fakes-gets-an-upgrade/)

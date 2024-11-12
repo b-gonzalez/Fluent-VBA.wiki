@@ -10,7 +10,9 @@ Fluent VBA has a few different advantages over other VBA unit testing libraries.
 
 * Fluent VBA is the only [fluent](https://en.wikipedia.org/wiki/Fluent_interface) unit testing library available for writing unit tests in VBA.
 
-* Fluent VBA likely has the best docs available of any of the unit testing libraries for VBA (Most programmers are really bad at writing docs).
+* Fluent VBA likely has the best docs available of any of the unit testing libraries for VBA. (Most programmers are really bad at writing docs).
+
+* Fluent VBA is the only unit testing library for VBA that provides two similar (but distinct) testing APIs.
 
 * Fluent VBA supports (AFAIK) more events than any other unit testing framework in VBA.
 
@@ -20,15 +22,13 @@ Fluent VBA has a few different advantages over other VBA unit testing libraries.
 
 * Fluent VBA is the only unit testing library (AFAIK) that supports dynamic data structures (ArrayList, Queue, etc.) in addition to the standard ones (Array, Collection, Dictionary, etc.)
 
-* Fluent VBA is the only unit testing library for VBA that provides two similar (but distinct) testing APIs.
-
 * Fluent VBA is (AFAIK) the only unit testing library that's been compiled to Twin Basic. Over 99% of the tests I've compile and pass in TwinBasic. The tests that do not are likely due to bugs in TwinBasic that will likely be fixed at some point in the future.
 
 * Fluent VBA is (AFAIK) the most extensively tested unit testing library written in VBA.
 
-* Fluent VBA has strong test coverage. In production, testing code is commonly between one-to-one or one-to-three i.e. there are one to three lines of testing code for every one line of production code. Fluent VBA's testing coverage is currently around one-to-two.
+* Fluent VBA has strong test coverage. In production, testing code is commonly between one-to-one or one-to-three (c.f. Unit Testing Principles, Patterns, and Practices by Vladimir Khorikov.) i.e. there are one to three lines of testing code for every one line of production code. Fluent VBA's testing coverage is currently around one-to-two.
 
-* There are three tiers of testing that are used in the 1,500+ tests that the library uses to test itself:
+There are three tiers of testing that are used in the 1,500+ tests that the library uses to test itself:
 
 1. One tier is the cFluent and cFluentOf objects that all the tests incorporate for the library to test itself. All of the tests uses both objects to ensure the output is as expected.
 

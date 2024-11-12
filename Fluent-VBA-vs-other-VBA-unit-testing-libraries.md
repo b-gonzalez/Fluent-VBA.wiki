@@ -38,6 +38,10 @@ There are three tiers of testing that are used in the 1,500+ tests that the libr
 
 # Arguments for other unit testing frameworks
 
+## One class file / no class file
+
+Some other unit testing frameworks use either only one class module or no class modules at all. This can feel similar to importing a library in other languages or referencing an external library in VBA. So if someone prefers tightly integrated tests with only one class module, or none at all, Fluent VBA is not a good option. But many other unit testing libraries for VBA are available that can support this scenario.
+
 ## Rubberduck VBA Unit Testing
 
 Rubberduck VBA has a Fakes API that has some interesting properties. E.g. you can create a test that fakes a msgbox without actually displaying it. That is not something Fluent VBA is capable of doing. You can read more about Rubberduck VBA's Fakes API [here](https://rubberduckvba.blog/2022/11/26/rubberduck-fakes-gets-an-upgrade/)

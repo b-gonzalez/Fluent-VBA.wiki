@@ -1,6 +1,6 @@
 # Arguments for Fluent VBA
 
-Fluent VBA has a few different advantages over other VBA unit testing libraries. I will list some of the advantages below:
+Fluent VBA has some advantages over other VBA unit testing libraries. I will list some of the advantages below:
 
 * All of the class modules in Fluent VBA are PublicNotCreatable. This allows Fluent VBA code to be used in external projects.
 

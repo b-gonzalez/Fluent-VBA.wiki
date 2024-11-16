@@ -46,4 +46,4 @@ Some other unit testing frameworks use either only one class module or no class 
 
 ## Rubberduck VBA Unit Testing
 
-Rubberduck VBA has a powerful Fakes API that has some interesting properties. E.g. you can create a test that fakes a msgbox without actually displaying it. That is not something Fluent VBA is capable of doing. You can read more about Rubberduck VBA's Fakes API [here](https://rubberduckvba.blog/2022/11/26/rubberduck-fakes-gets-an-upgrade/) and [here](https://rubberduckvba.com/Features/Summary?name=FakesApi)
+Rubberduck VBA has a powerful Fakes API that has some interesting properties. E.g. you can create a test that fakes a msgbox without actually displaying a msgbox popup. That is not something Fluent VBA is capable of doing. You can read more about Rubberduck VBA's Fakes API [here](https://rubberduckvba.blog/2022/11/26/rubberduck-fakes-gets-an-upgrade/) and [here](https://rubberduckvba.com/Features/Summary?name=FakesApi)

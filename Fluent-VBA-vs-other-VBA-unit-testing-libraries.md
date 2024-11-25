@@ -40,7 +40,7 @@ Some other unit testing frameworks use either only one class module or no class 
 
 ## Extensive method chaining
 
-Fluent VBA has been criticized for extensive method chaining. People would prefer a library with only one or perhaps two chained methods. Fluent VBA testing functions commonly have three. While this criticism is valid, it is very easy to work around this. You can use the With statement with fluent / fluentOf objects, you can use helper functions, etc. You can always go from more chained methods to less but not vice versa. 
+Fluent VBA has been criticized for extensive method chaining. People would prefer a library with only one or perhaps two chained methods. Fluent VBA testing functions commonly have three. And some functionality within the Meta object may even have more than that. While this criticism is valid, it is very easy to work around this. You can use the With statement with fluent / fluentOf objects, you can use helper functions, etc. You can always go from more chained methods to less but not vice versa. 
 
 Still, I think some people would argue that they shouldn't need to do that. And their criticism is more related to a fundamental design issue within the API. People who argue this criticism are likely unaware that Fluent VBA's was designed in an extremely modular way. It is not tightly coupled with the client API. I have done proof of concept testing with additional client APIs that do not require fluent or FluentOf objects. And it would not be particularly difficult to design a new client API with only one or two method chain calls. 
 

@@ -38,6 +38,14 @@ Some other unit testing frameworks use either only one class module or no class 
 
 **NOTE:** Fluent VBA will likely support the ability to be used as an external reference in the future when 1) Twin Basic supports 100% of its tests (currently +99% are supported). And 2) When Twin Basic releases an open-source license for projects like Fluent VBA.
 
-## Rubberduck VBA Unit Testing
+## Extensive method chaining
+
+Fluent VBA has been criticized for extensive method chaining. People would prefer a library with only one or perhaps two chained methods. Fluent VBA testing functions commonly have three. While this criticism is valid, it is very easy to work around this. You can use the With statement with fluent / fluentOf objects, you can use helper functions, etc. You can always go from more chained methods to less but not vice versa. 
+
+Still, I think some people would argue that they shouldn't need to do that. And their criticism is more related to a fundamental design issue within the API. People who argue this criticism are likely unaware that Fluent VBA's was designed in an extremely modular way. It is not tightly coupled with the client API. I have done proof of concept testing with additional client APIs that do not require fluent or FluentOf objects. And it would not be particularly difficult to design a new client API with only one or two method chain calls. 
+
+The bigger issue is in relation to testing. The tests are tightly coupled with fluent and fluentOf objects. I have done a proof of concept with dynamic tests that could support multiple different client APIs. The effort in refactoring the +1,500 legacy tests to support this could be significant. But perhaps that's something I'll explore at some point in the future.
+
+## Fakes API (Rubberduck VBA)
 
 Rubberduck VBA has a powerful Fakes API that has some interesting properties. E.g. you can create a test that fakes a msgbox without actually displaying a msgbox popup. That is not something Fluent VBA is capable of doing. You can read more about Rubberduck VBA's Fakes API [here](https://rubberduckvba.blog/2022/11/26/rubberduck-fakes-gets-an-upgrade/) and [here](https://rubberduckvba.com/Features/Summary?name=FakesApi)

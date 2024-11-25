@@ -44,7 +44,7 @@ Fluent VBA has been criticized for extensive method chaining. People would prefe
 
 Still, I think some people would argue that they shouldn't need to do that. And their criticism is more related to a fundamental design issue within the API. Unlike many VBA projects, Fluent VBA's was designed in an extremely modular way. The testing functions are not tightly coupled with the client API for example. I have done proof of concept testing with additional client APIs that do not require Fluent or FluentOf objects. And it would not be particularly difficult to design a new client API with only one or two method chain calls. 
 
-The bigger issue is in relation to testing. The tests are tightly coupled with fluent and fluentOf objects. I have done a proof of concept with dynamic tests that could support multiple different client APIs. The effort in refactoring the +1,500 legacy tests to support this could be significant. But perhaps that's something I'll explore at some point in the future.
+The bigger issue is in relation to testing. The tests _are_ tightly coupled with Fluent and FluentOf objects. But they do not need to be. I have done a proof of concept with dynamic tests that could support multiple different client APIs. The effort in refactoring the +1,500 legacy tests to support this could be significant. But perhaps that's something I'll explore at some point in the future.
 
 ## Fakes API (Rubberduck VBA)
 

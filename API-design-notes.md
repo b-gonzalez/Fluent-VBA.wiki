@@ -42,6 +42,8 @@ Factoring these differences into account, see if your usage falls better into on
 
 ## Separating cFluent and cFluentOf into their own classes
 
+**EDIT:** cFluent and cFluentOf now implement default members. So variables of this type no longer need to be declared as IFluent and IFluentOf respectively.
+
 After some relatively difficult work, cFluent and cfluent of were separated into their own classes. Previously, there was only one main class which was cFluent. cFluent initially implemented no interface on its design. So to create a fluent object, you'd just create a new instance of cFluent. Later, it was suggested that I add new functionality to extend how the tests could be written. I ended up doing this by implementing a number of new interfaces. I forgot the exact count, but at least three new interfaces were implemented. All of these interfaces were implemented in the cFluent object. And the two that are relevant for this discussion are IFluent and IFluentOf. 
 
 IFluent became essentially what cFluent used to be. And IFluentOf was expanded with the new functionality. Making this change internally made cFluent a bit of a mess. But externally, the benefit was fairly substantial. The user gained expanded flexibility with how the tests could be written. What change did they need to make to use this new functionality? All they needed to do was declare the same object they'd been using under a new interface.

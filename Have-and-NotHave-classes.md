@@ -1,5 +1,9 @@
 The cHave and cHave classes both implement the IHave interface. I will provide a breakdown of the methods in each interface below. If the methods pass the test, they will return true. Otherwise they will return false. The value returned may be negated if the cNotHave object was used.
 
+## Elements
+
+Checks to see if the data structure provided in the testing value contains the elements provided in the paramarray as the testing input.
+
 ## ErrorDescriptionOf()
 
 Checks to see if the error provided as a test value matches the description provided as a parameter to the function.
@@ -29,6 +33,18 @@ Checks to see whether the test value has a length that's less than the value pro
 ## MinLengthOf()
 
 Checks to see whether the test value has a length that's greater than the value provided to the method.
+
+## Procedure
+
+Checks to see if an objects implements a specific procedure. Supports properties (let, set, get), functions, and subroutines.
+
+**NOTE:** This method has several caveats. Under the hood it works by assigning values to the setters (let and set), and calling the functions and subs. As a result of that, here are some things you may want to note when using this function:
+
+* Use an empty object that you are okay with its data being overwritten if you want to check for setters.
+
+* For property get and functions, it will return the value if the call was successful.
+
+* For subs it will execute the code in the sub if the call was successful. So be aware of that if you use procedures with subs.
 
 ## SameElementsAs() 
 

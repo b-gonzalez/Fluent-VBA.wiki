@@ -5,8 +5,8 @@ Option Explicit
 
 Sub aTourOfFluentVBA()
     '//To get started with VBA, you need to declare variables as IFluent or IFluent like this
-    Dim fluent As IFluent
-    Dim testFluent As IFluentOf
+    Dim fluent As cFluent
+    Dim testFluent As cFluentOf
     
     '//Once you've done that, you can create new instances of them like so
     

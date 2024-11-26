@@ -4,7 +4,7 @@ The sub below includes lots of different examples on how you might use Fluent VB
 Option Explicit
 
 Sub aTourOfFluentVBA()
-    '//To get started with VBA, you need to declare variables as IFluent or IFluent like this
+    '//To get started with VBA, you need to declare variables as cFluent or cFluent like this
     Dim fluent As cFluent
     Dim testFluent As cFluentOf
     

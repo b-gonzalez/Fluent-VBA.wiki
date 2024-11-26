@@ -1,6 +1,6 @@
 The cHave and cHave classes both implement the IHave interface. I will provide a breakdown of the methods in each interface below. If the methods pass the test, they will return true. Otherwise they will return false. The value returned may be negated if the cNotHave object was used.
 
-## Elements
+## Elements()
 
 Checks to see if the data structure provided in the testing value contains the elements provided in the paramarray as the testing input.
 
@@ -34,7 +34,7 @@ Checks to see whether the test value has a length that's less than the value pro
 
 Checks to see whether the test value has a length that's greater than the value provided to the method.
 
-## Procedure
+## Procedure()
 
 Checks to see if an objects implements a specific procedure. Supports properties (let, set, get), functions, and subroutines.
 

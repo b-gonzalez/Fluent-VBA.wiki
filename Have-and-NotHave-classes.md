@@ -38,6 +38,8 @@ Checks to see whether the test value has a length that's greater than the value 
 
 Checks to see if an objects implements a specific procedure. Supports properties (let, set, get), functions, and subroutines.
 
+Procedure support bitwise flags. You can see an example of how to use these in the Procedure bitwise flag tests section in the MiscTests function in the mTests.bas file.
+
 **NOTE:** This method has several caveats. Under the hood it works by assigning values to the setters (let and set), and calling the functions and subs. As a result of that, here are some things you may want to note when using this function:
 
 * Use an empty object that you are okay with its data being overwritten if you want to check for setters.

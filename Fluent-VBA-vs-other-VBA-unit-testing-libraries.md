@@ -30,6 +30,8 @@ There are three tiers of testing that are used in the 1,500+ tests that the libr
 
 1. The final tier is a user-defined events tier. This tier taps into user-defined events raised by Fluent VBA's Test object and ensures that the output is as expected and matches the output from the other tiers.
 
+I would exercise caution with libraries that do not have extensive testing. I have, at this point, likely fixed hundreds of bugs within my library. And I almost certainly would not have caught many of them without extensive testing. Libraries that aren't extensively tested will likely have bugs that will pop up at some point. This is not to say that Fluent VBA is bug free because that is almost certainly not true. The best I can do is try to minimize the chances that bugs are in the library. And when they do pop up, add tests so that if they pop up again they will be immediately flagged.
+
 # Arguments for other unit testing frameworks
 
 ## One class module / no class modules

@@ -4,6 +4,10 @@ The cHave and cHave classes both implement the IHave interface. I will provide a
 
 Checks to see if the data structure provided in the testing value contains the elements provided in the paramarray as the testing input.
 
+## ElementsInDataStructure()
+
+Checks to see if the data structure provided in the testing value contains the elements provided in the datastructure provided as the testing input.
+
 ## ErrorDescriptionOf()
 
 Checks to see if the error provided as a test value matches the description provided as a parameter to the function.

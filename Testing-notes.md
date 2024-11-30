@@ -1,6 +1,8 @@
 ## Introduction
 
-Fluent VBA implements lots of different tests to test itself. Most of the testing code is in the mTests module with some additional testing code being in the zEvents class module. It currently integrates over 1,500 tests. You can see all of the tests that Fluent VBA uses to test itself [here](https://github.com/b-gonzalez/Fluent-VBA/blob/main/Source/mTests.bas) 
+Fluent VBA implements lots of different tests to test itself. Most of the testing code is in the mTests module with some additional testing code being in the zEvents class module. It currently integrates over 1,500 tests. You can see all of the tests that Fluent VBA uses to test itself [here](https://github.com/b-gonzalez/Fluent-VBA/blob/main/Source/mTests.bas)
+
+**NOTE:** The tests that use ArrayLists require .NET Framework 3.5 to run. If it is not installed, VBA will throw an exception. You can read more about that [here](https://stackoverflow.com/questions/40625618/automation-error-2146232576-80131700-on-creating-an-array)
 
 ## Testing structure
 

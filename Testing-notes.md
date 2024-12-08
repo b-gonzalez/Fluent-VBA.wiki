@@ -20,6 +20,10 @@ The mTests module has a DocumentationTests sub that contains hundreds of tests. 
 
 These tests also use a For and two For-Each loops using Test objects to validate the expected results and various testing attributes.
 
+## Twin Basic Tests
+
+Some of the tests I've written don't work correctly in TwinBasic. Currently, Twin Basic is capable of running +98% of the tests. For the remaining tests, they are or are not run based on a boolean value in mTests called G_TB_SKIP. This value should be set to true when the TwinBasic library is used if the tests are to be run.
+
 ## Misc. tests
 
 Misc tests contains tests that don't fit with the testing structure that all of the other tests incorporate.

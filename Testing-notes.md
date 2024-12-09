@@ -22,7 +22,7 @@ These tests also use a For and two For-Each loops using Test objects to validate
 
 ## twinBASIC Tests
 
-Some of the tests I've written don't work correctly in twinBASIC. Currently, twinBASIC is capable of running +98% of the tests. For the remaining tests, they are or are not run based on a boolean value in mTests called G_TB_SKIP. This value should be set to true when the twinBASIC library is used if the tests are to be run.
+Some of the tests I've written don't work correctly in twinBASIC. Currently, twinBASIC is capable of correctly running +98% of the tests. For the remaining tests (most of which look like they're related to errors), they are or are not run based on a boolean value in mTests called G_TB_SKIP. This value should be set to true when the twinBASIC library is used if the tests are to be run.
 
 ## Misc. tests
 

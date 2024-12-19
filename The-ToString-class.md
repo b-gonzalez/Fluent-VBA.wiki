@@ -10,4 +10,4 @@ A property containing the character to be used to wrap strings. This value is se
 
 ### WrapIfString
 
-A method that wraps an input with the WrapChar if that input is a string.
+A method that wraps an input with the WrapChar value if that input is a string.

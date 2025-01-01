@@ -1,5 +1,9 @@
 The cHave and cHave classes both implement the IHave interface. I will provide a breakdown of the methods in each interface below. If the methods pass the test, they will return true. Otherwise they will return false. The value returned may be negated if the cNotHave object was used.
 
+## DepthCountOf
+
+Checks to see if the depth value provided in the testing input matches the depth of the innermost non-empty data structure.
+
 ## Elements()
 
 Checks to see if the data structure provided in the testing value contains the elements provided in the paramarray as the testing input.
@@ -37,6 +41,10 @@ Checks to see whether the test value has a length that's less than the value pro
 ## MinLengthOf()
 
 Checks to see whether the test value has a length that's greater than the value provided to the method.
+
+## NestedCountOf()
+
+Checks to see whether the value provided in the testing input matches the count of all non-datastructure elements within a datastructure.
 
 ## Procedure()
 

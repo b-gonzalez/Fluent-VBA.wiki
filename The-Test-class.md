@@ -24,15 +24,15 @@ A boolean property that indicates whether a test object's result property is nul
 
 ## HigherVal
 
-A double type property that is a type of testing input. It will only have a value when used with methods that require a lowerValue and a higherValue e.g. Between, LengthBetween, etc.
+A variant type property that is a type of testing input. It has a default value of Null. Its default value is overridden when used with methods that require a lowerValue and a higherValue e.g. Between, LengthBetween, etc.
 
 ## LowerVal
 
-A double type property that is a type of testing input. It will only have a value when used with methods that require a lowerValue and a higherValue e.g. Between, LengthBetween, etc.
+A variant type property that is a type of testing input. It has a default value of Null. Its default value is overridden when used with methods that require a lowerValue and a higherValue e.g. Between, LengthBetween, etc.
 
 ## NegateValue
 
-A boolean property that indicates whether a test object was created by one of the not classes (yes if true, false otherwise).
+A boolean property that indicates whether a test object was created by one of the Not classes (e.g. NotBe, NotHave, ShouldNot). If so, its value is set to true and false otherwise.
 
 ## Result
 

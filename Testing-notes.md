@@ -14,15 +14,17 @@ Most of the tests use the EqualTo() method to ensure that the correct result is 
 
 These tests also use a For and two For-Each loops using Test objects to validate the expected results and various testing attributes.
 
-## Documentation tests
+## Testing functions tests
 
-The mTests module has a DocumentationTests sub that contains hundreds of tests. These tests document the various objects and methods in the API by using them in the tests. This is broken down into three types of documentation tests: positiveDocumentationTests, negativeDocumentationTests, nullDocumentationTests, and emptyDocumentationTests. The negativeDocumentationTests check the opposite of what the positiveDocumenationTests test for. A test that should evaluate to false may pass simply because the default data type of the boolean is false. Not because the test evaluates as it should for example. If there was some issue with the library and this happened in a positive test, it would be caught in the corresponding negative test. And vice versa. The nullDocumentationTests check to see that the testing methods are provided with valid inputs. And the emptyDocumentation tests check if the test was provided with a testing value.
+Each testing method has an a method with a set of tests associated with it. E.g. the EqualTo() method has a function called EqualToTests() which contain the tests for the EqualTo() function. Most testing methods have five sections: Positive documentation tests, negative documentation tests, positive null documentation tests, negative null documentation tests, and empty tests. A few testing methods (I believe OneOf() and SameTypeAs()) do not have null tests. This is because the testing method return null when either the testing input or testing value is a value that does not make sense. OneOf() and SameTypeAs() are both capable of accepting any value of any type. So there is no input that can be provided to them which does not make sense. And hence, they do not return null for this reason.
 
-These tests also use a For and two For-Each loops using Test objects to validate the expected results and various testing attributes.
+## twinBASIC tests
 
-## twinBASIC Tests
+Some of the tests I've written don't work correctly in twinBASIC. Currently, twinBASIC is capable of correctly running +98% of the tests. Some of the testing methods are or are not run based on a boolean value in mTests called G_TB_SKIP. The testing functions that are conditionally run based on this value are: ErroneousTests, ErorrDescriptionOfTests, ErrorNumberOfTests, and ProcedureTests. In some cases, some instances of these tests can run without error while others cannot. For simplicity, I just conditionally run all the tests in the testing methods based on the value of G_TB_SKIP.
 
-Some of the tests I've written don't work correctly in twinBASIC. Currently, twinBASIC is capable of correctly running +98% of the tests. For the remaining tests (most of which look like they're related to errors), they are or are not run based on a boolean value in mTests called G_TB_SKIP. This value should be set to true when the twinBASIC library is used if the tests are to be run.
+## cleanString tests
+
+Clean string tests are tests that are related to various aspects of string cleaning. These were originally in the Misc. tests section. But they got large enough that putting them in their own function made sense.
 
 ## Misc. tests
 

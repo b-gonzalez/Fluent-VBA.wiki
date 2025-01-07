@@ -12,11 +12,11 @@ Fluent VBA has some advantages over other VBA unit testing libraries. I will lis
 
 * Fluent VBA is the only unit testing library that supports custom iterables
 
-* Fluent VBA likely supports more events than any other unit testing framework in VBA.
+* Fluent VBA likely supports more events than any other unit testing framework for VBA.
 
 * Fluent VBA likely has the best docs available of any of the unit testing libraries for VBA.
 
-* Fluent VBA likely has the strongest data structure support of any unit testing library.
+* Fluent VBA likely has the strongest data structure support of any unit testing library for VBA.
 
 * Fluent VBA has strong test coverage. In production, testing code coverage is commonly between one-to-one or one-to-three (c.f. Unit Testing Principles, Patterns, and Practices by Vladimir Khorikov.) i.e. there are one to three lines of testing code for every one line of production code. Fluent VBA's testing coverage from the tests that it uses to test itself is currently around one-to-two.
 

@@ -16,7 +16,7 @@ To see more about the difference between cFluent and cFluentOf objects, you can 
 
 ## Fluent VBA tests
 
-Since Fluent VBA is a unit testing library, it can be used (and is used) to test itself. Fluent VBA incorporates over 1,700 tests to do this. To see more about the various types of tests that can be written using Fluent VBA, you can see more details [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/Testing-notes)
+Since Fluent VBA is a unit testing library, it can be used (and is used) to test itself. To see more about the various types of tests that can be written using Fluent VBA, you can see more details [here](https://github.com/b-gonzalez/Fluent-VBA/wiki/Testing-notes)
 
 ## Fluent VBA in external projects
 

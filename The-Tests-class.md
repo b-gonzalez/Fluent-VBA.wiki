@@ -6,7 +6,11 @@ The Tests class contains properties, methods and user-defined events.
 
 ### Algorithm property
 
-Sets an enumeration that determines whether the recursive or iterative algorithm is used by the properties / methods that support them (e.g. InDataStructure(s), StrTestingInput, StrTestingValue, etc.)
+Sets an enumeration that determines whether the recursive and/or iterative algorithm is used by the properties / methods that support them (e.g. InDataStructure(s), StrTestingInput, StrTestingValue, etc.)
+
+Algorthm supports bitwise flags. So it can be set like so
+
+`Fluent.Meta.Tests.Algorithm = flAlgorithm.flIterative + flAlgorithm.flRecursive`
 
 ### ApproximateEqual
 

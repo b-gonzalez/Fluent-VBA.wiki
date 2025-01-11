@@ -40,9 +40,9 @@ I would exercise caution with libraries that do not have extensive testing. I ha
 
 ## One class module / no class modules
 
-Some other unit testing frameworks use either only one class module or no class modules at all. This can feel similar to importing a library in other languages or referencing an external library in VBA. So if someone prefers tightly integrated tests with only one class module, or none at all, Fluent VBA is not a good option. But many other unit testing libraries for VBA are available that can support this scenario. 
+Some other unit testing frameworks use either only one class module or no class modules at all. This can feel similar to importing a library in other languages or referencing an external library in VBA. Fluent VBA now offers a library that's compiled using TwinBASIC. So using this can provide a similar experience. But if someone prefers tightly integrated tests with only one class module, or none at all, Fluent VBA may not a good option. But many other unit testing libraries for VBA are available that can support this scenario. 
 
-**NOTE:** Fluent VBA will likely support the ability to be used as an external reference in the future when 1) Twin Basic supports 100% of its tests (currently +98% are supported). And 2) When Twin Basic releases an open-source license for projects like Fluent VBA.
+**NOTE:** Most of the tests (I believe +98%) can pass when running using the TwinBASIC dll. I'm hoping that one day I'll be able to run 100% of the tests but that is currently out of my control.
 
 ## Extensive method chaining
 

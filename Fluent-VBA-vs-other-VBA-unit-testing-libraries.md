@@ -10,7 +10,7 @@ Fluent VBA has some advantages over other VBA unit testing libraries. I will lis
 
 * Fluent VBA is the only unit testing library that uses a [many-valued logic system](https://en.wikipedia.org/wiki/Many-valued_logic) (True, False, Null and Empty)
 
-* Fluent VBA is the only unit testing library that supports custom iterables.
+* Fluent VBA is the only unit testing library that supports multiple custom iterables (I expect that most don't even support one.)
 
 * Fluent VBA is the only unit testing library that supports bitwise flags.
 

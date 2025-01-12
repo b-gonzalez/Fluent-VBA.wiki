@@ -6,6 +6,8 @@ This class contains properties that provide information related to the testing f
 * The number of Empty or Null associated with a method (Unexpected)
 * The name of the testing function (Name)
 
+TestingFunctionsInfos supports custom iterables that can be iterated using ITestingFunctionsInfo variables.
+
 ## Properties
 
 ### Alphabetic

@@ -4,6 +4,7 @@ This class contains properties that provide information related to the testing f
 * The number of True values associated with a method (Passed)
 * The number of False values associated with a method (Failed)
 * The number of Empty or Null associated with a method (Unexpected)
+* The name of the testing function (Name)
 
 ## Properties
 

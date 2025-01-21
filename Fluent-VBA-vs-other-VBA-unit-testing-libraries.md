@@ -52,6 +52,12 @@ Still, I think some people would argue that they shouldn't need to do that. And 
 
 The bigger issue is in relation to testing. The tests _are_ tightly coupled with Fluent and FluentOf objects. But they do not need to be. I have done a proof of concept with dynamic tests that could support multiple different client APIs. The major effort in refactoring the tests to support this could be significant. But perhaps that's something I'll explore at some point in the future.
 
-## Fakes API (Rubberduck VBA)
+## Rubberduck VBA
+
+### Fakes API
 
 Rubberduck VBA has a powerful Fakes API that has some interesting properties. E.g. you can create a test that fakes a msgbox without actually displaying a msgbox popup. That is not something Fluent VBA is capable of doing. You can read more about Rubberduck VBA's Fakes API [here](https://rubberduckvba.blog/2022/11/26/rubberduck-fakes-gets-an-upgrade/) and [here](https://rubberduckvba.com/Features/Summary?name=FakesApi)
+
+### Rubberduck with Moq
+
+Rubberduck VBA recently added Moq support to their add-in. This allows powerful testing capabilities with COM objects. You can read more about what they've done with Moq [here](https://www.reddit.com/r/vba/comments/1i60xl4/moqvba_with_rubberduck/).

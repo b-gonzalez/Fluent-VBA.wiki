@@ -60,4 +60,4 @@ Rubberduck VBA has a powerful Fakes API that has some interesting properties. E.
 
 ### Rubberduck with Moq
 
-Rubberduck VBA recently added Moq support to their add-in. This allows powerful testing capabilities with COM objects. You can read more about what they've done with Moq [here](https://www.reddit.com/r/vba/comments/1i60xl4/moqvba_with_rubberduck/).
+Rubberduck VBA recently added Moq support to their add-in. This allows powerful testing capabilities with COM objects. You can read more about what they've done with Moq [here](https://github.com/rubberduck-vba/Rubberduck/wiki/VBA-Moq-Mocking-Framework).

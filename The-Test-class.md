@@ -22,13 +22,17 @@ A boolean property that indicates whether a test object's result property is emp
 
 A boolean property that indicates whether a test object's result property is null
 
+## HasSelfReferential
+
+Indicates whether a data structure provided as a testing value or testing input is self referential. If neither is a data structure then its value is null.
+
 ## HigherVal
 
-A variant type property that is a type of testing input. It has a default value of Null. Its default value is overridden when used with methods that require a lowerValue and a higherValue e.g. Between, LengthBetween, etc.
+Returns the higher value when used with testing functions that require a lowerValue and a higherValue e.g. Between, LengthBetween, etc. If one of those testing functions is not used then it returns null.
 
 ## LowerVal
 
-A variant type property that is a type of testing input. It has a default value of Null. Its default value is overridden when used with methods that require a lowerValue and a higherValue e.g. Between, LengthBetween, etc.
+Returns the lowervalue when used with testing functions that require a lowerValue and a higherValue e.g. Between, LengthBetween, etc. If one of those testing functions is not used then it returns null.
 
 ## NegateValue
 
@@ -40,11 +44,19 @@ A variant property containing the value for the result of the test.
 
 ## StrTestValue
 
-A string property that is a string representation of the testing value
+A string property that is a string representation of the testing value. If a self referential data structure is provided as a testing value, then this property returns null.
 
 ## StrTestInput
 
-A string property that is a string representation of the testing (if applicable)
+A string property that is a string representation of the testing (if applicable). If a self referential data structure is provided as a testing value, then this property returns null.
+
+## TestingInput
+
+A variant property containing the testing input that was used with a testing method.
+
+## TestingInputIsSelfReferential
+
+A conditionally boolean property that indicates whether a data structure provided as a testing input is self referential. If the testing input is not a data structure then its value is null.
 
 ## TestName
 
@@ -54,10 +66,11 @@ A string property that allows a testing name to be associated with a Fluent or F
 
 A variant property containing the testing value that was used within a test.
 
+## TestingValueIsSelfReferential
+
+A conditionally boolean property that indicates whether a data structure provided as a testing value is self referential. If the testing value is not a data structure then its value is null.
+
 ## TestingValueSet
 
 A boolean property that indicates whether a test value has been set. It returns true if it has and false otherwise.
 
-## TestingInput
-
-A variant property containing the testing input that was used with a testing method.

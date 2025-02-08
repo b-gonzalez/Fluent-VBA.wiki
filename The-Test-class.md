@@ -10,7 +10,7 @@ A string property that allows a testing category to be associated with a Fluent 
 
 A string property containing the value for the fluent path that was used within a test.
 
-## Function name
+## FunctionName
 
 A string property that holds the name of the function that was used in the fluent path.
 

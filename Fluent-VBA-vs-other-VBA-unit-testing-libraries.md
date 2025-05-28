@@ -20,7 +20,7 @@ Fluent VBA has some advantages over other VBA unit testing libraries. I will lis
 
 * Fluent VBA likely has the strongest data structure support of any unit testing library for VBA.
 
-* Fluent VBA is likely the only unit testing framework that can accept self-referential data structures as an input without throwing a stack overflow error or getting stuck in an infinite loop.
+* Fluent VBA is likely the only unit testing library that can accept self-referential data structures as an input without throwing a stack overflow error or getting stuck in an infinite loop.
 
 * Fluent VBA has strong test coverage. In production, testing code coverage is commonly between one-to-one or one-to-three (c.f. Unit Testing Principles, Patterns, and Practices by Vladimir Khorikov.) i.e. there are one to three lines of testing code for every one line of production code. Fluent VBA's testing coverage from the tests that it uses to test itself is currently around one-to-two.
 

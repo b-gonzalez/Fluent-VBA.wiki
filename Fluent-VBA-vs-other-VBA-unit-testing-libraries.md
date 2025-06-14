@@ -28,7 +28,7 @@ Fluent VBA has some advantages over other VBA unit testing libraries. I will lis
 
 There are three tiers of testing that are used in the nearly 1,900 tests that the library uses to test itself:
 
-1. One tier is the cFluent and cFluentOf objects that all the tests incorporate for the library to test itself. All of the tests uses both objects to ensure the output is as expected.
+1. One tier is the cFluent and cFluentOf objects that all the tests incorporate for the library to test itself. All of the tests use both objects to ensure the output is as expected.
 
 1. Another tier is the positive and negative documentation tests. These testing results are used to incorporate all of the Not objects in the testing and ensure that the outputs for all of the inputs are as expected. Both testing methods `Debug.Assert` each individual test. In addition to that, both testing methods use a For and two For-Each loops using Test objects to validate the expected results and various testing attributes.
 
@@ -55,6 +55,8 @@ Still, I think some people would argue that they shouldn't need to do that. And 
 The bigger issue is in relation to testing. The tests _are_ tightly coupled with Fluent and FluentOf objects. But they do not need to be. I have done a proof of concept with dynamic tests that could support multiple different client APIs. The major effort in refactoring the tests to support this could be significant. But perhaps that's something I'll explore at some point in the future.
 
 ## Rubberduck VBA
+
+From what I've seen, Rubberduck is the only other unit testing library for VBA that you should consider using. While they're both unit testing libraries, Rubberduck's and Fluent VBA's testing functionality mostly don't overlap. You can see a brief description of some neat offerings from Rubberduck below:
 
 ### Fakes API
 

@@ -1,4 +1,4 @@
-There's a few things related to API design I'd like to discuss. So I thought I'd create a page to put them here:
+There are some things related to the project design that I'd like to discuss. So I thought I'd create a page to put them here:
 
 ## Using Debug.Assert with the testing methods
 

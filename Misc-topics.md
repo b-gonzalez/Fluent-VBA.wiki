@@ -12,4 +12,4 @@ I've done a few separate posts on StackExchange's Code Review forum outlining ch
 
 You can see posts on the web discussing Fluent VBA below:
 
-* [Week in Review: June 14, 2025 - NoLongerSet(https://nolongerset.com/week-in-review-2025-06-14/#new-to-me)
+* [Week in Review: June 14, 2025 - NoLongerSet](https://nolongerset.com/week-in-review-2025-06-14/#new-to-me)

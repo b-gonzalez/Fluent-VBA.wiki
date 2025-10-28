@@ -7,3 +7,9 @@ I've done a few separate posts on StackExchange's Code Review forum outlining ch
 * [Fluent VBA: One Year Later](https://codereview.stackexchange.com/questions/279992/fluent-vba-one-year-later)
 
 * [Fluent VBA: Two (almost three) Years Later](https://codereview.stackexchange.com/questions/292994/fluent-vba-two-almost-three-years-later)
+
+# Posts discussing Fluent VBA
+
+You can see posts on the web discussing Fluent VBA below:
+
+* [Week in Review: June 14, 2025 - NoLongerSet(https://nolongerset.com/week-in-review-2025-06-14/#new-to-me)

@@ -6,6 +6,14 @@ The Test class is used to store attributes from each unit test that a fluent obj
 
 A string property that allows a testing category to be associated with a Fluent or FluentOf object.
 
+## ContinueWithSelfReferentialIfPossible
+
+A boolean property that determines if a testing function should continue with a self-referential data structure if possible. This property is false by default. 
+
+The testing functions where this will be possible will be the ones where recursive or iterative functions are not used in the testing functions. e.g. with the `InDataStructure` function, this will not be possible since recursive / iterative iteration through the data structure is required. With a testing function like `Something`, this will be possible since no recursive / iterative algorithms are used in the testing function.
+
+For all tests where self-referential data structures are detected, all of the strTest functions will have null values since recursive / iterative algorithms are required to convert data structures to their string representations.
+
 ## FluentPath
 
 A string property containing the value for the fluent path that was used within a test.

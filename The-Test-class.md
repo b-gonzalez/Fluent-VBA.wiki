@@ -46,9 +46,17 @@ A variant property containing the value for the result of the test.
 
 A string property that is a string representation of the testing value. If a self referential data structure is provided as a testing value, then this property returns null.
 
+## StrTestValuePretty
+
+A string property that is a formatted string representation of the testing value. If a data structure is provided as a testing value, all elements, including nested elements are formatted with tabs. If a self referential data structure is provided as a testing value, then this property returns null.
+
 ## StrTestInput
 
 A string property that is a string representation of the testing (if applicable). If a self referential data structure is provided as a testing value, then this property returns null.
+
+## StrTestInputPretty
+
+A string property that is a formatted string representation of the testing (if applicable). If a data structure is provided as a testing input, all elements, including nested elements are formatted with tabs.  If a self referential data structure is provided as a testing value, then this property returns null.
 
 ## TestingInput
 

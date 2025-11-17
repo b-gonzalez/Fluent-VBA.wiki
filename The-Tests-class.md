@@ -78,7 +78,17 @@ Returns a TestStrings object. You can read more about TestStrings [here](https:/
 
 Allows the user to add custom data structures that are now used in the library for usage with some of the data structure methods / properties (e.g. InDataStructure(s), StrTestingInput, StrTestingValue, etc.). 
 
-The data structures supported by the API out of the box include the array, the collection, the dictionary object, and the ArrayList.
+### AddFromFluent
+
+Adds the tests from a Fluent object
+
+### AddFrom
+
+Adds the tests from a FluentOf object
+
+### AddFrom
+
+Adds the tests from the Tests object that can be contained in either the Fluent or FluentOf objects.
 
 ### CheckTest method
 

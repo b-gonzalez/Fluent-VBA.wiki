@@ -10,7 +10,7 @@ The Have property returns an instance of either a cHave or a cNotHave object. Th
 
 ## Method notes
 
-ShouldNot objects return the opposite truth values of Should objects. So if a method contained in a should object would return true, the corresponding method in a ShouldNot object would return false.
+ShouldNot objects return the opposite truth values of Should objects. So if a method contained in a Should object would return true, the corresponding method in a ShouldNot object would return false.
 
 ## Contain()
 

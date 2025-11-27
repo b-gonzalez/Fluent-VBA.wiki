@@ -24,7 +24,7 @@ This method tests to see whether a string argument provided to EndWith() is what
 
 This method checks to see whether an expression provided in the test value evaluates to the value provide to the method.
 
-**NOTE:** EvaluateTo() uses the Evaluate function under the hood. This function is only available in Microsoft Excel. So Excel is required as a dependency in order for this function to work correctly.
+**NOTE:** `EvaluateTo()` uses the `Evaluate()` function under the hood. This function is only available in Microsoft Excel. So Excel is required as a dependency in order for this function to work correctly.
 
 ## StartWith()
 

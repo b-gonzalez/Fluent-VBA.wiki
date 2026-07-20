@@ -64,7 +64,7 @@ Procedure support bitwise flags. You can see an example of how to use these in t
 
 Checks to see if the data structure provided in the testing value has the same elements as the data structure provided in the testing input
 
-For SameElementsAs to evaluate to true, both data structures much have the same elements.
+For SameElementsAs to evaluate to true, both data structures must have the same elements.
 
 ## SameTypeAs() 
     

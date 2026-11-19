@@ -22,6 +22,8 @@ Each testing method has an a method with a set of tests associated with it. E.g.
 
 Some of the tests I've written don't work correctly in twinBASIC. Currently, twinBASIC is capable of correctly running +98% of the tests. Some of the testing methods are or are not run based on a boolean value in mTests called G_TB_SKIP. The testing functions that are conditionally run based on this value are: ErroneousTests, ErorrDescriptionOfTests, ErrorNumberOfTests, and ProcedureTests. In some cases, some instances of these tests can run without error while others cannot. For simplicity, I just conditionally run all the tests in the testing methods based on the value of G_TB_SKIP.
 
+The reason for this is due to a [known issue with TwinBasic](https://github.com/twinbasic/twinbasic/issues/56#issuecomment-5955094770) that's been outstanding for years. My tests will not be able to correctly run until this issue is fixed.
+
 ## cleanString tests
 
 Clean string tests are tests that are related to various aspects of string cleaning. These were originally in the Misc. tests section. But they got large enough that putting them in their own function made sense.
